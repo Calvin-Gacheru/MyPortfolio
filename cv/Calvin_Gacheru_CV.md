@@ -79,7 +79,7 @@ Final-year Data Science & Analytics student at USIU-Africa who builds AI systems
 - Engineered temporal and spatial features from **93,000 ride records**. A leakage-safe scikit-learn pipeline reached a mean **R² of 0.985** (SD 0.002) across 5-fold cross-validation.
 - Served the model through a validated FastAPI microservice and a Streamlit client, with multi-container Docker orchestration and GitHub Actions CI on every push.
 
-### MamaGuard — Maternal Risk Detection System · code on request · 2026
+### MamaGuard — Maternal Risk Detection System · [GitHub](https://github.com/Calvin-Gacheru/Maternal-Risk-Detection-System) · 2026
 *Python · XGBoost · Random Forest · SHAP · Streamlit · SQLite · APScheduler · Africa's Talking SMS*
 
 - Built clinical decision support for community health workers. It scores the risk of preeclampsia, gestational diabetes and anaemia from vitals, using engineered features such as MAP and BP velocity.
