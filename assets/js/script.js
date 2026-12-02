@@ -153,41 +153,7 @@ const finePointer   = window.matchMedia('(hover: hover) and (pointer: fine)');
 
 
 /* ──────────────────────────────────────────
-   3. METRICS — count up when visible
-─────────────────────────────────────────── */
-(function initCounters() {
-  const counters = document.querySelectorAll('.count[data-count]');
-  if (!counters.length || reducedMotion.matches) return;
-
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (!entry.isIntersecting) return;
-      const el = entry.target;
-      const target = Number(el.dataset.count);
-      const decimals = Number(el.dataset.decimals || 0);
-      const duration = 1400;
-      const start = performance.now();
-
-      const tick = (now) => {
-        const t = Math.min((now - start) / duration, 1);
-        const eased = 1 - Math.pow(1 - t, 4);
-        el.textContent = (target * eased).toFixed(decimals);
-        if (t < 1) requestAnimationFrame(tick);
-      };
-      requestAnimationFrame(tick);
-      observer.unobserve(el);
-    });
-  }, { threshold: 0.6 });
-
-  counters.forEach(el => {
-    el.textContent = (0).toFixed(Number(el.dataset.decimals || 0));
-    observer.observe(el);
-  });
-})();
-
-
-/* ──────────────────────────────────────────
-   4. GLASS SHEEN + MAGNETIC BUTTONS
+   3. GLASS SHEEN + MAGNETIC BUTTONS
 ─────────────────────────────────────────── */
 (function initPointerEffects() {
   if (!finePointer.matches) return;
@@ -215,7 +181,7 @@ const finePointer   = window.matchMedia('(hover: hover) and (pointer: fine)');
 
 
 /* ──────────────────────────────────────────
-   5. PROJECT INDEX — category filter
+   4. PROJECT INDEX — category filter
 ─────────────────────────────────────────── */
 (function initFilters() {
   const buttons = document.querySelectorAll('.filter[data-filter]');
@@ -253,7 +219,7 @@ const finePointer   = window.matchMedia('(hover: hover) and (pointer: fine)');
 
 
 /* ──────────────────────────────────────────
-   6. CERTIFICATE DIALOG — accessible PDF preview
+   5. CERTIFICATE DIALOG — accessible PDF preview
 ─────────────────────────────────────────── */
 (function initCertDialog() {
   const dialog   = document.getElementById('cert-dialog');
@@ -290,7 +256,7 @@ const finePointer   = window.matchMedia('(hover: hover) and (pointer: fine)');
 
 
 /* ──────────────────────────────────────────
-   7. COPY EMAIL
+   6. COPY EMAIL
 ─────────────────────────────────────────── */
 (function initCopyEmail() {
   const btn = document.getElementById('copy-email');
@@ -328,7 +294,7 @@ const finePointer   = window.matchMedia('(hover: hover) and (pointer: fine)');
 
 
 /* ──────────────────────────────────────────
-   8. HERO FIELD — data points that cluster
+   7. HERO FIELD — data points that cluster
       around the cursor and link into an agent graph
 ─────────────────────────────────────────── */
 (function initHeroField() {
@@ -557,7 +523,7 @@ const finePointer   = window.matchMedia('(hover: hover) and (pointer: fine)');
 
 
 /* ──────────────────────────────────────────
-   9. BACK TO TOP — appears while scrolling up
+   8. BACK TO TOP — appears while scrolling up
 ─────────────────────────────────────────── */
 (function initToTop() {
   const btn = document.getElementById('to-top');
@@ -589,7 +555,7 @@ const finePointer   = window.matchMedia('(hover: hover) and (pointer: fine)');
 
 
 /* ──────────────────────────────────────────
-   10. FOOTER YEAR
+   9. FOOTER YEAR
 ─────────────────────────────────────────── */
 (function initYear() {
   const el = document.getElementById('year');

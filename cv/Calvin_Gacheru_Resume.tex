@@ -1,5 +1,5 @@
 % Calvin Gacheru Mwangi — Résumé (one-page version of Calvin_Gacheru_CV.tex)
-% Build: xelatex Calvin_Gacheru_Resume.tex
+% Build (from repo root): xelatex -output-directory=. cv/Calvin_Gacheru_Resume.tex
 % Single-column, text-based layout so applicant tracking systems parse it cleanly.
 
 \documentclass[10pt,a4paper]{article}
@@ -80,7 +80,7 @@
 % ───────────────────────────── Header ─────────────────────────────
 {\fontsize{22}{26}\selectfont\fontseries{sb}\selectfont Calvin Gacheru Mwangi}\par
 \vspace{2pt}
-{\fontsize{11.5}{13.5}\selectfont\color{accent} Data Scientist \& AI Engineer\,—\,Agentic AI, RAG and Production ML}\par
+{\fontsize{11.5}{13.5}\selectfont\color{accent} Data Scientist \& AI Engineer\,—\,AI systems that ship, not just notebooks}\par
 \vspace{4pt}
 {\small\color{muted}
 Nairobi, Kenya\sep
@@ -92,15 +92,15 @@ Nairobi, Kenya\sep
 
 % ───────────────────────────── Summary ─────────────────────────────
 \section{Summary}
-Final-year Data Science student at USIU-Africa who ships AI systems, not just notebooks. I build \textbf{LangGraph agents} and \textbf{RAG} pipelines on pgvector,
-train and explain ML models, and deploy them with \textbf{FastAPI}, \textbf{Docker} and CI/CD. I have delivered a live production website for a commercial client,
-and I am seeking graduate or junior roles in AI engineering, ML or data science.
+Final-year Data Science student at USIU-Africa who takes AI from raw data to deployment. I build \textbf{LangGraph agents} and \textbf{RAG} pipelines on pgvector,
+train and explain ML and computer-vision models, and ship them with \textbf{FastAPI}, \textbf{Docker} and CI/CD. Two sites live in production, 30 public projects.
+Seeking graduate or junior roles in AI engineering, machine learning or data science.
 
 % ───────────────────────────── Skills ─────────────────────────────
 \section{Skills}
-\skill{Languages}{Python (advanced), SQL, JavaScript, HTML/CSS, R, Bash}
 \skill{AI \& LLMs}{LangGraph, LangChain, RAG, tool calling, pgvector, Qdrant, Groq, DeepSeek, OpenAI API, Ollama}
-\skill{Machine Learning}{scikit-learn, XGBoost, LightGBM, PyTorch, NLP, time-series forecasting, SHAP, Grad-CAM, \mbox{cross-validation}}
+\skill{Machine Learning}{scikit-learn, XGBoost, LightGBM, PyTorch, YOLO, ResNet transfer learning, NLP, forecasting, SHAP, Grad-CAM}
+\skill{Languages}{Python (advanced), SQL, JavaScript, HTML/CSS, R, Bash}
 \skill{Engineering \& MLOps}{FastAPI, Docker, GitHub Actions CI/CD, PostgreSQL, SQLAlchemy, Redis, Kubernetes, Linux, Git}
 \skill{Data \& Security}{pandas, NumPy, ETL, Power BI, Plotly, Streamlit\sep TLS/SSL, IAM/RBAC, KMS encryption, JWT auth}
 
@@ -108,7 +108,7 @@ and I am seeking graduate or junior roles in AI engineering, ML or data science.
 \section{Experience}
 \entry{Freelance Web Developer — BikBat Insurance Agency}{2026}{Nairobi, Kenya\,·\,live client engagement}
 \begin{itemize}
-  \item Delivered the client's business website as sole developer, from brief to production. I owned domain registration, DNS and hosting, and the site is live at \href{https://bikbatinsurance.com}{\color{accent}\mbox{bikbatinsurance.com}}.
+  \item Shipped the client's business website to production as sole developer, owning build, domain registration, DNS and hosting. Live at \href{https://bikbatinsurance.com}{\color{accent}\mbox{bikbatinsurance.com}}.
   \item Structured service listings and trust-building content to convert visitors into insurance enquiries.
 \end{itemize}
 
@@ -136,10 +136,10 @@ and I am seeking graduate or junior roles in AI engineering, ML or data science.
 \end{itemize}
 
 \vspace{3pt}
-\project{LexiAssist — Explainable Handwriting Screening}{GitHub}{https://github.com/Calvin-Gacheru/LexiAssist}{2026}
-  {Python · PyTorch · ResNet18 · Grad-CAM · Streamlit}
+\project{MPALA — Cattle Identification from Muzzle Photos}{GitHub}{https://github.com/Calvin-Gacheru/Mpala-Cow-Muzzle-Identification}{2026}
+  {Python · PyTorch · YOLO · ResNet50 · Streamlit\,·\,team of two}
 \begin{itemize}
-  \item Fine-tuned ResNet18 against a CNN baseline, using writer-aware group 5-fold cross-validation and a decision threshold tuned for recall of at least 0.90. Served it in Streamlit with Grad-CAM heatmaps and a consent gate.
+  \item Reached \textbf{90.4\% rank-1} re-identification on \textbf{39 cows never seen in training} (4,986 photos, 242 animals, split by animal with zero leakage). YOLO detects the muzzle (mAP@0.5 0.856) and ResNet50 embeddings match it to registered cattle.
 \end{itemize}
 
 \vspace{3pt}
@@ -150,9 +150,10 @@ and I am seeking graduate or junior roles in AI engineering, ML or data science.
 \end{itemize}
 
 \begin{itemize}
-  \item \textbf{Also:} RAG knowledge retrieval for technical support (LangChain, pgvector, Groq)\sep MamaGuard maternal-risk scoring (XGBoost, SHAP, SMS alerts)\sep
-  diabetes screening (XGBoost + SMOTE, \textbf{88\% recall})\sep Twitter sentiment NLP (\textbf{93\% F1})\sep secure MinIO storage (TLS, RBAC, KMS; \textbf{100k} records)\sep
-  \href{https://calvin-gacheru.github.io/MyPortfolio/projects.html}{\color{accent}all 20 projects}
+  \item \raggedright\textbf{Also:} LexiAssist explainable handwriting screening (PyTorch, Grad-CAM, writer-aware CV)\sep RAG knowledge retrieval (LangChain, pgvector, Groq)\sep
+  MamaGuard maternal-risk scoring (XGBoost, SHAP, SMS alerts)\sep secure MinIO storage (TLS, RBAC, KMS; \textbf{100k} records)\sep
+  \href{https://arcadekenya.com}{\color{accent}arcadekenya.com} party-games site\sep
+  \href{https://calvin-gacheru.github.io/MyPortfolio/projects.html}{\color{accent}all 30 projects}
 \end{itemize}
 
 % ───────────────────────────── Education ─────────────────────────────

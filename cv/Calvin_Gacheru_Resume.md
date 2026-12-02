@@ -1,5 +1,5 @@
 # Calvin Gacheru Mwangi
-**Data Scientist & AI Engineer — Agentic AI, RAG and Production ML**
+**Data Scientist & AI Engineer — AI systems that ship, not just notebooks**
 
 Nairobi, Kenya | [calvin.g.mwangi@gmail.com](mailto:calvin.g.mwangi@gmail.com) | [Portfolio](https://calvin-gacheru.github.io/MyPortfolio/) | [LinkedIn](https://ke.linkedin.com/in/calvin-gacheru-057672281) | [GitHub](https://github.com/Calvin-Gacheru)
 
@@ -7,7 +7,7 @@ Nairobi, Kenya | [calvin.g.mwangi@gmail.com](mailto:calvin.g.mwangi@gmail.com) |
 
 ## Summary
 
-Final-year Data Science student at USIU-Africa who ships AI systems, not just notebooks. I build **LangGraph agents** and **RAG** pipelines on pgvector, train and explain ML models, and deploy them with **FastAPI**, **Docker** and CI/CD. I have delivered a live production website for a commercial client, and I am seeking graduate or junior roles in AI engineering, ML or data science.
+Final-year Data Science student at USIU-Africa who takes AI from raw data to deployment. I build **LangGraph agents** and **RAG** pipelines on pgvector, train and explain ML and computer-vision models, and ship them with **FastAPI**, **Docker** and CI/CD. Two sites live in production, 30 public projects. Seeking graduate or junior roles in AI engineering, machine learning or data science.
 
 ---
 
@@ -26,7 +26,7 @@ Final-year Data Science student at USIU-Africa who ships AI systems, not just no
 ### Freelance Web Developer — BikBat Insurance Agency
 *Nairobi, Kenya · live client engagement | 2026*
 
-- Delivered the client's business website as sole developer, from brief to production. I owned domain registration, DNS and hosting, and the site is live at [bikbatinsurance.com](https://bikbatinsurance.com).
+- Shipped the client's business website to production as sole developer, owning build, domain registration, DNS and hosting. Live at [bikbatinsurance.com](https://bikbatinsurance.com).
 - Structured service listings and trust-building content to convert visitors into insurance enquiries.
 
 ### Data Science Intern — Prodigy InfoTech
@@ -49,17 +49,17 @@ Final-year Data Science student at USIU-Africa who ships AI systems, not just no
 
 - Built a LangGraph agent that turns natural conversation into tool calls on tasks, calendar events and habits. Shipped it as an installable PWA with JWT authentication, deployed on Railway.
 
-### LexiAssist — Explainable Handwriting Screening · [GitHub](https://github.com/Calvin-Gacheru/LexiAssist) · 2026
-*Python · PyTorch · ResNet18 · Grad-CAM · Streamlit*
+### MPALA — Cattle Identification from Muzzle Photos · [GitHub](https://github.com/Calvin-Gacheru/Mpala-Cow-Muzzle-Identification) · 2026
+*Python · PyTorch · YOLO · ResNet50 · Streamlit · team of two*
 
-- Fine-tuned ResNet18 against a CNN baseline, using writer-aware group 5-fold cross-validation and a decision threshold tuned for recall of at least 0.90. Served it in Streamlit with Grad-CAM heatmaps and a consent gate.
+- Reached **90.4% rank-1** re-identification on **39 cows never seen in training** (4,986 photos, 242 animals, split by animal with zero leakage). YOLO detects the muzzle (mAP@0.5 0.856) and ResNet50 embeddings match it to registered cattle.
 
 ### Uber Price Prediction — Production MLOps Pipeline · [GitHub](https://github.com/Calvin-Gacheru/Uber-Price-Prediction) · 2026
 *Python · scikit-learn · FastAPI · Streamlit · Docker Compose · GitHub Actions*
 
 - Reached a mean **R² of 0.985** across 5-fold cross-validation on **93,000 rides** with a leakage-safe pipeline. Served it through FastAPI and Streamlit in multi-container Docker, with CI on every push.
 
-**Also:** RAG knowledge retrieval for technical support (LangChain, pgvector, Groq) | MamaGuard maternal-risk scoring (XGBoost, SHAP, SMS alerts) | diabetes screening (XGBoost + SMOTE, **88% recall**) | Twitter sentiment NLP (**93% F1**) | secure MinIO storage (TLS, RBAC, KMS; **100k** records) | [all 20 projects](https://calvin-gacheru.github.io/MyPortfolio/projects.html)
+**Also:** LexiAssist explainable handwriting screening (PyTorch, Grad-CAM, writer-aware CV) | RAG knowledge retrieval (LangChain, pgvector, Groq) | MamaGuard maternal-risk scoring (XGBoost, SHAP, SMS alerts) | secure MinIO storage (TLS, RBAC, KMS; **100k** records) | [arcadekenya.com](https://arcadekenya.com) party-games site | [all 30 projects](https://calvin-gacheru.github.io/MyPortfolio/projects.html)
 
 ---
 

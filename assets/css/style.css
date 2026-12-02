@@ -228,8 +228,6 @@ strong { font-weight: 600; color: var(--text); }
 }
 .btn-glass:hover { background: var(--glass-bg-h); border-color: var(--signal-text); }
 
-.btn-ghost { border: 1px solid transparent; color: var(--muted); }
-.btn-ghost:hover { color: var(--text); border-color: var(--line-strong); }
 
 .btn .icon { width: 1rem; height: 1rem; }
 .btn-primary:hover .icon { transform: translate(2px,-2px); }
@@ -518,16 +516,6 @@ strong { font-weight: 600; color: var(--text); }
   background: linear-gradient(180deg, transparent 60%, rgba(10,12,15,.45));
   pointer-events: none;
 }
-
-.metrics { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.4rem 1rem; }
-.metric dt { font-size: .74rem; color: var(--muted); line-height: 1.35; }
-.metric dd {
-  margin-top: .3rem;
-  font-family: var(--font-mono); font-weight: 500;
-  font-size: clamp(2.2rem, 5vw, 3.2rem); line-height: 1; letter-spacing: -0.05em;
-  color: var(--text);
-}
-.metric .unit { color: var(--signal-text); font-size: .55em; margin-left: .05em; }
 
 .track-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; }
 .track-badge {

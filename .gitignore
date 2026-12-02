@@ -1,1 +1,13 @@
+# Browser-test screenshots
 .playwright-mcp/
+
+# LaTeX build artifacts (PDFs are committed on purpose)
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Private: cover letters (template + per-company copies)
+cover-letters/

@@ -1,5 +1,5 @@
 # Calvin Gacheru Mwangi
-**Data Scientist & AI Engineer — Agentic AI, RAG and Production ML**
+**Data Scientist & AI Engineer — AI systems that ship, not just notebooks**
 
 Nairobi, Kenya | [calvin.g.mwangi@gmail.com](mailto:calvin.g.mwangi@gmail.com) | [Portfolio](https://calvin-gacheru.github.io/MyPortfolio/) | [LinkedIn](https://ke.linkedin.com/in/calvin-gacheru-057672281) | [GitHub](https://github.com/Calvin-Gacheru)
 
@@ -7,7 +7,7 @@ Nairobi, Kenya | [calvin.g.mwangi@gmail.com](mailto:calvin.g.mwangi@gmail.com) |
 
 ## Profile
 
-Final-year Data Science & Analytics student at USIU-Africa who builds AI systems end to end, from data pipeline to deployed service. I design **LangGraph agents** and **RAG** systems on PostgreSQL/pgvector, train and explain ML and deep-learning models (XGBoost, PyTorch, SHAP, Grad-CAM), and ship them behind **FastAPI** in **Docker** with CI/CD. I have delivered a live production website for a commercial client, and my portfolio includes 20 public projects. I am looking for graduate and junior roles in AI engineering, machine learning and data science.
+Final-year Data Science & Analytics student at USIU-Africa who builds AI systems end to end, from data pipeline to deployed service. I design **LangGraph agents** and **RAG** systems on PostgreSQL/pgvector, train and explain ML and deep-learning models (XGBoost, PyTorch, SHAP, Grad-CAM), and ship them behind **FastAPI** in **Docker** with CI/CD. I have two sites live in production, including one for a commercial client, and 30 public projects, each documented with its method, result and limits. I am looking for graduate and junior roles in AI engineering, machine learning and data science.
 
 ---
 
@@ -55,6 +55,12 @@ Final-year Data Science & Analytics student at USIU-Africa who builds AI systems
 - Built a full-stack assistant whose LangGraph agent turns natural conversation into tool calls that create, update and review tasks, calendar events and habits.
 - Shipped it as an installable Progressive Web App with JWT/bcrypt authentication, an async PostgreSQL backend and cloud deployment on Railway.
 
+### MPALA — Cattle Identification from Muzzle Photos · [GitHub](https://github.com/Calvin-Gacheru/Mpala-Cow-Muzzle-Identification) · 2026
+*Python · PyTorch · YOLO · ResNet50 · CLAHE · Streamlit · term project, team of two*
+
+- Identifies individual cattle from the muzzle's unique ridge pattern, a non-invasive alternative to ear tags. Reached **90.4% rank-1** re-identification on **39 cows never seen in training** (4,986 photos of 242 animals, split by animal with verified zero leakage). YOLO muzzle detection scored mAP@0.5 of 0.856.
+- Stress-tested it honestly: accuracy held at 83.7% under heavy JPEG compression, but one-shot enrolment reaches only about 45% and rejecting unregistered cows remains weak (43% equal-error rate).
+
 ### AI Knowledge Retrieval System — RAG for Technical Support · [GitHub](https://github.com/Calvin-Gacheru/AI-KNOWLEDGE-RETRIEVAL-SYSTEM) · 2026
 *Python · LangChain · pgvector · all-MiniLM-L6-v2 · Groq · FastAPI · Docker Compose*
 
@@ -73,23 +79,25 @@ Final-year Data Science & Analytics student at USIU-Africa who builds AI systems
 - Engineered temporal and spatial features from **93,000 ride records**. A leakage-safe scikit-learn pipeline reached a mean **R² of 0.985** (SD 0.002) across 5-fold cross-validation.
 - Served the model through a validated FastAPI microservice and a Streamlit client, with multi-container Docker orchestration and GitHub Actions CI on every push.
 
-### MamaGuard — Maternal Risk Detection System · [GitHub](https://github.com/Calvin-Gacheru/Maternal-Risk-Detection-System) · 2026
+### MamaGuard — Maternal Risk Detection System · code on request · 2026
 *Python · XGBoost · Random Forest · SHAP · Streamlit · SQLite · APScheduler · Africa's Talking SMS*
 
 - Built clinical decision support for community health workers. It scores the risk of preeclampsia, gestational diabetes and anaemia from vitals, using engineered features such as MAP and BP velocity.
 - Explained each prediction with SHAP and generated WHO-aligned action plans. Automated appointment booking, SMS reminders and escalation to a nurse after three missed visits.
+- High-risk F1 of about 0.88 on synthetic data mirroring the Kaggle maternal-health dataset; not clinically validated.
 
 ---
 
 ## Additional Projects
 
-- **Diabetes Risk Screening** — handled severe class imbalance with SMOTE and class-weighted XGBoost, reaching **88% recall**, and shipped it as a Streamlit app.
-- **Twitter Entity Sentiment Analysis** — built an NLP pipeline tuned with GridSearchCV to a **93% F1-score** and deployed it as a live brand-monitoring app.
+- **Arcade Kenya** — built and launched [arcadekenya.com](https://arcadekenya.com), a free party-games site (trivia, imposter and word games) celebrating Kenyan culture.
+- **Diabetes Risk Screening** — recall-first screening that handles severe class imbalance with SMOTE and class-weighted XGBoost, shipped as a Streamlit app.
+- **Twitter Entity Sentiment Analysis** — NLP pipeline tuned with GridSearchCV and deployed as a brand-monitoring Streamlit app.
 - **Secure Cloud Storage Architecture** — hardened MinIO with TLS, IAM/RBAC policies and KMS server-side encryption, validated on **100,000** synthetic records.
 - **Behavioural Explainer** — built a local-first RAG system (Ollama, Llama 3.1, Qdrant) with a Typer CLI that explains interpersonal scenarios through psychology research.
 - **Stroke Prediction with Bayesian Networks** — built a causal DAG with exact inference by variable elimination, with the structure validated using BIC/BDeu.
 
-Full list of 20 projects: [calvin-gacheru.github.io/MyPortfolio/projects.html](https://calvin-gacheru.github.io/MyPortfolio/projects.html)
+Full list of 30 projects: [calvin-gacheru.github.io/MyPortfolio/projects.html](https://calvin-gacheru.github.io/MyPortfolio/projects.html)
 
 ---
 
@@ -100,15 +108,9 @@ United States International University – Africa (USIU-Africa), Nairobi · fina
 
 ---
 
-## Certifications
+## Certifications & Languages
 
 - **Build AI Agents using LangGraph** — Simplilearn (credential 10119397) — Apr 2026
 - **Data Science Internship, Certificate of Completion** — Prodigy InfoTech (PIT/SEP25/00116) — Oct 2025
 
----
-
-## Languages & Interests
-
-**Languages:** English (native), Swahili (native) | **Interests:** Kaggle competitions, Linux and systems tinkering, chess, music, reading
-
-*References available on request.*
+**Languages:** English (native) | Swahili (native)
