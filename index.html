@@ -208,17 +208,12 @@
         </p>
 
         <h1 class="hero-title" id="hero-title">
-          <span class="hero-line">Calvin Gacheru</span>
-          <span class="hero-line hero-line-muted">Mwangi</span>
+          AI systems that <em class="serif">ship</em>, not&nbsp;just notebooks.
         </h1>
 
-        <p class="hero-tagline">
-          Data Scientist by training.<br />
-          AI Engineer by <em class="serif">obsession</em>.
-        </p>
-
         <p class="hero-lead">
-          I build agentic AI systems, RAG pipelines and production ML — and I ship them, not just notebooks.
+          I’m <strong>Calvin Gacheru Mwangi</strong>, a Data Scientist by training and AI Engineer by obsession.
+          I build agentic AI, RAG pipelines and production ML, and I take them from raw data all the way to deployment.
         </p>
 
         <div class="hero-cta">
@@ -226,21 +221,20 @@
             See selected work
             <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
           </a>
-          <a href="Calvin_Gacheru_Resume.pdf" class="btn btn-glass magnetic" download>
+          <a href="Calvin_Gacheru_Resume.pdf" class="hero-alt" download>
+            or download my résumé
             <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
-            Résumé
-          </a>
-          <a href="Calvin_Gacheru_CV.pdf" class="btn btn-ghost magnetic" download>
-            <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
-            CV
           </a>
         </div>
 
-        <ul class="hero-meta mono" aria-label="Quick facts">
-          <li>BSc Data Science &amp; Analytics ’27</li>
-          <li>Agentic AI · LangGraph · RAG</li>
-          <li>Python · FastAPI · Docker</li>
-        </ul>
+        <dl class="spec glass mono" aria-label="Model card: Calvin Gacheru Mwangi">
+          <div class="spec-head"><span>model_card.yaml</span><span class="spec-ver">v4.0 · stable</span></div>
+          <div><dt>model</dt><dd>calvin-gacheru-mwangi</dd></div>
+          <div><dt>trained_on</dt><dd>BSc Data Science &amp; Analytics, USIU-Africa ’27</dd></div>
+          <div><dt>fine_tuned_for</dt><dd>Agentic AI · LangGraph · RAG</dd></div>
+          <div><dt>serves_via</dt><dd>Python · FastAPI · Docker</dd></div>
+          <div><dt>region</dt><dd>Nairobi, KE · remote-ready</dd></div>
+        </dl>
       </div>
 
       <a href="#about" class="scroll-cue" aria-label="Scroll to About">
@@ -285,28 +279,6 @@
             <img src="portrait.webp" alt="Portrait of Calvin Gacheru Mwangi" width="592" height="798" loading="lazy" decoding="async" />
           </figure>
 
-          <article class="tile glass tile-metrics reveal" aria-label="Key results">
-            <p class="tile-label mono">Key results</p>
-            <dl class="metrics">
-              <div class="metric">
-                <dt class="mono">Variance explained (R²) — 93k rides</dt>
-                <dd><span class="count" data-count="98.5" data-decimals="1">98.5</span><span class="unit">%</span></dd>
-              </div>
-              <div class="metric">
-                <dt class="mono">Best F1 — NLP sentiment</dt>
-                <dd><span class="count" data-count="93">93</span><span class="unit">%</span></dd>
-              </div>
-              <div class="metric">
-                <dt class="mono">Projects shipped</dt>
-                <dd><span class="count" data-count="20">20</span></dd>
-              </div>
-              <div class="metric">
-                <dt class="mono">Live client site</dt>
-                <dd><span class="count" data-count="1">1</span></dd>
-              </div>
-            </dl>
-          </article>
-
         </div>
         <div class="section-more reveal">
           <a class="btn btn-glass magnetic" href="about.html">
@@ -331,7 +303,7 @@
 
           <article class="case glass reveal">
             <div class="case-top">
-              <span class="case-id mono">A-01</span>
+              <span class="case-id mono"><span class="case-kind">Model card</span> A-01</span>
               <a class="case-link" href="https://github.com/Calvin-Gacheru/Automated-Junior-Analyst" target="_blank" rel="noopener" aria-label="MyAnalyst on GitHub (opens in new tab)">
                 <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
               </a>
@@ -343,14 +315,15 @@
             <dl class="pmr">
               <div><dt class="mono">Problem</dt><dd>Answering business questions means juggling spreadsheets, policy documents and ad-hoc analysis code.</dd></div>
               <div><dt class="mono">Method</dt><dd>A LangGraph agent routes each question to quant, document or hybrid tracks, writes pandas code, runs it in a network-isolated Docker sandbox and retries on failure.</dd></div>
-              <div><dt class="mono">Result</dt><dd>Proactive EDA and forecasts on upload, plus answers that check computed numbers against targets in the documents, with citations.</dd></div>
+              <div class="pmr-result"><dt class="mono">Result</dt><dd>Proactive EDA and forecasts on upload, plus answers that check computed numbers against targets in the documents, with citations.</dd></div>
+              <div class="pmr-limits"><dt class="mono">Limits</dt><dd>No formal evaluation suite yet; answer quality depends on the underlying LLM (DeepSeek).</dd></div>
             </dl>
             <ul class="tags mono"><li>Python</li><li>LangGraph</li><li>FastAPI</li><li>pgvector</li><li>Docker</li><li>DeepSeek</li></ul>
           </article>
 
           <article class="case glass reveal">
             <div class="case-top">
-              <span class="case-id mono">A-02</span>
+              <span class="case-id mono"><span class="case-kind">Model card</span> A-02</span>
               <a class="case-link" href="https://github.com/Calvin-Gacheru/MySaidi" target="_blank" rel="noopener" aria-label="MySaidi on GitHub (opens in new tab)">
                 <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
               </a>
@@ -362,7 +335,8 @@
             <dl class="pmr">
               <div><dt class="mono">Problem</dt><dd>Managing tasks, calendars and habits across apps is friction-heavy.</dd></div>
               <div><dt class="mono">Method</dt><dd>A LangGraph agent on Groq parses intent from natural conversation and edits the user’s schedule directly.</dd></div>
-              <div><dt class="mono">Result</dt><dd>A secure, installable PWA with JWT auth — plan your day by just talking to it.</dd></div>
+              <div class="pmr-result"><dt class="mono">Result</dt><dd>A secure, installable PWA with JWT auth — plan your day by just talking to it.</dd></div>
+              <div class="pmr-limits"><dt class="mono">Limits</dt><dd>Not yet measured with outside users; intent parsing is only as reliable as the LLM behind it.</dd></div>
             </dl>
             <ul class="tags mono"><li>Python</li><li>FastAPI</li><li>LangGraph</li><li>Groq</li><li>PostgreSQL</li><li>JWT</li></ul>
           </article>
@@ -374,10 +348,8 @@
 
           <article class="case glass reveal">
             <div class="case-top">
-              <span class="case-id mono">B-01</span>
-              <a class="case-link" href="https://github.com/Calvin-Gacheru/Maternal-Risk-Detection-System" target="_blank" rel="noopener" aria-label="Maternal Risk Detection System on GitHub (opens in new tab)">
-                <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
-              </a>
+              <span class="case-id mono"><span class="case-kind">Model card</span> B-01</span>
+              <span class="case-private mono">Code on request</span>
             </div>
             <h4 class="case-title">Maternal Risk Detection System</h4>
             <ol class="pipeline mono" aria-label="System flow">
@@ -386,14 +358,15 @@
             <dl class="pmr">
               <div><dt class="mono">Problem</dt><dd>High-risk pregnancies — preeclampsia, gestational diabetes, anaemia — are often flagged too late.</dd></div>
               <div><dt class="mono">Method</dt><dd>A risk-scoring model on patient vitals, with SHAP explaining every single prediction.</dd></div>
-              <div><dt class="mono">Result</dt><dd>Explainable flags clinicians can trust, plus automated SMS reminders via Africa’s Talking.</dd></div>
+              <div class="pmr-result"><dt class="mono">Result</dt><dd>High-risk F1 of ~0.88 (recall ~0.87) on a synthetic dataset mirroring the Kaggle maternal-health data; every flag ships with a SHAP explanation, plus automated SMS reminders via Africa’s Talking.</dd></div>
+              <div class="pmr-limits"><dt class="mono">Limits</dt><dd>Trained and scored on synthetic data; not clinically validated.</dd></div>
             </dl>
             <ul class="tags mono"><li>Python</li><li>SHAP</li><li>APScheduler</li><li>SQLite</li><li>Streamlit</li></ul>
           </article>
 
           <article class="case glass reveal">
             <div class="case-top">
-              <span class="case-id mono">B-02</span>
+              <span class="case-id mono"><span class="case-kind">Model card</span> B-02</span>
               <a class="case-link" href="https://github.com/Calvin-Gacheru/Uber-Price-Prediction" target="_blank" rel="noopener" aria-label="Uber Price Prediction on GitHub (opens in new tab)">
                 <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
               </a>
@@ -405,7 +378,8 @@
             <dl class="pmr">
               <div><dt class="mono">Problem</dt><dd>Models that live in notebooks never reach the people who need predictions.</dd></div>
               <div><dt class="mono">Method</dt><dd>A tuned Random Forest served through FastAPI + Pydantic behind a Streamlit UI, containerised.</dd></div>
-              <div><dt class="mono">Result</dt><dd>A repeatable path from raw data to deployment with automated GitHub Actions CI/CD.</dd></div>
+              <div class="pmr-result"><dt class="mono">Result</dt><dd>R² of 0.985 ± 0.002 across 5-fold cross-validation on 93k rides. Preprocessing lives inside the sklearn pipeline and IDs are dropped to rule out leakage; the score is high because distance and time features drive most of the fare. Shipped with GitHub Actions CI/CD.</dd></div>
+              <div class="pmr-limits"><dt class="mono">Limits</dt><dd>Fit on one corporate-ride dataset; not tested on other cities or time periods.</dd></div>
             </dl>
             <ul class="tags mono"><li>scikit-learn</li><li>FastAPI</li><li>Docker</li><li>Streamlit</li><li>GitHub Actions</li></ul>
           </article>
@@ -413,7 +387,7 @@
         </div>
         <div class="section-more reveal">
           <a class="btn btn-glass magnetic" href="projects.html">
-            View all 20 projects
+            View all 30 projects
             <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
           </a>
         </div>
