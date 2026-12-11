@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Projects — Calvin Gacheru Mwangi</title>
-  <meta name="description" content="Every project by Calvin Gacheru Mwangi: agentic AI, RAG, machine learning, data engineering, cloud security and web development." />
+  <meta name="description" content="Data science and AI engineering projects by Calvin Gacheru Mwangi: machine learning, NLP and search, forecasting, statistics, agentic AI and RAG." />
   <meta name="keywords" content="Data Scientist Nairobi, AI Engineer Kenya, Agentic AI, LangGraph, RAG, Machine Learning Engineer, MLOps" />
   <meta name="author" content="Calvin Gacheru Mwangi" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -15,7 +15,7 @@
   <meta property="og:site_name" content="Calvin Gacheru Mwangi" />
   <meta property="og:locale" content="en_KE" />
   <meta property="og:title" content="Projects — Calvin Gacheru Mwangi" />
-  <meta property="og:description" content="30 projects across agentic AI, RAG, machine learning, data engineering, cloud security and web." />
+  <meta property="og:description" content="24 data science and AI engineering projects: machine learning, NLP and search, forecasting, agentic AI and RAG." />
   <meta property="og:url" content="https://calvin-gacheru.github.io/MyPortfolio/projects.html" />
   <meta property="og:image" content="https://calvin-gacheru.github.io/MyPortfolio/assets/img/og-image.png" />
   <meta property="og:image:type" content="image/png" />
@@ -25,7 +25,7 @@
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Projects — Calvin Gacheru Mwangi" />
-  <meta name="twitter:description" content="30 projects across agentic AI, RAG, machine learning, data engineering, cloud security and web." />
+  <meta name="twitter:description" content="24 data science and AI engineering projects: machine learning, NLP and search, forecasting, agentic AI and RAG." />
   <meta name="twitter:image" content="https://calvin-gacheru.github.io/MyPortfolio/assets/img/og-image.png" />
   <meta name="twitter:image:alt" content="Calvin Gacheru Mwangi — Data Scientist by training, AI Engineer by obsession." />
 
@@ -43,7 +43,7 @@
         "@id": "https://calvin-gacheru.github.io/MyPortfolio/projects.html#webpage",
         "url": "https://calvin-gacheru.github.io/MyPortfolio/projects.html",
         "name": "Projects — Calvin Gacheru Mwangi",
-        "description": "Every project by Calvin Gacheru Mwangi: agentic AI, RAG, machine learning, data engineering, cloud security and web development.",
+        "description": "Data science and AI engineering projects by Calvin Gacheru Mwangi: machine learning, NLP and search, forecasting, statistics, agentic AI and RAG.",
         "isPartOf": {
           "@id": "https://calvin-gacheru.github.io/MyPortfolio/#website"
         },
@@ -53,11 +53,76 @@
         },
         "mainEntity": {
           "@type": "ItemList",
-          "numberOfItems": 30,
+          "numberOfItems": 24,
           "itemListElement": [
             {
               "@type": "ListItem",
               "position": 1,
+              "item": {
+                "@type": "SoftwareSourceCode",
+                "name": "Bank Marketing Targeting — Who Should a Bank Call?",
+                "description": "Propensity model on 41,188 real telemarketing calls with the leaky call-duration feature removed. Turns calibrated probabilities into profit-optimal call lists (+81% profit with 72% fewer calls) and stress-tests the model across the 2008 financial crisis.",
+                "url": "https://github.com/Calvin-Gacheru/bank-marketing-targeting",
+                "author": {
+                  "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "SoftwareSourceCode",
+                "name": "Financial Inclusion in East Africa",
+                "description": "Who is banked in Kenya, Rwanda, Tanzania and Uganda, and why? Adjusted gaps from logistic regression with robust errors on 23,524 survey respondents, plus a calibrated model of account ownership (ROC-AUC 0.867) served as an API.",
+                "url": "https://github.com/Calvin-Gacheru/financial-inclusion-east-africa",
+                "author": {
+                  "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "SoftwareSourceCode",
+                "name": "Africa Energy & CO₂ to 2030",
+                "description": "Electricity, CO₂ and renewables forecasts for all 54 African countries. Five methods compared on 41,310 rolling-origin backtested forecasts, with intervals built from real past errors and a pipeline that re-runs every week.",
+                "url": "https://github.com/Calvin-Gacheru/africa-energy-forecast",
+                "author": {
+                  "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": "SoftwareSourceCode",
+                "name": "Swahili Sentiment API",
+                "description": "Sentiment analysis for Swahili, Sheng and code-mixed tweets (AfriSenti). Six models compared under stratified cross-validation; macro-F1 is twice the baseline and 83% accurate on confident predictions. Dockerised FastAPI with drift monitoring.",
+                "url": "https://github.com/Calvin-Gacheru/swahili-sentiment-api",
+                "author": {
+                  "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "item": {
+                "@type": "SoftwareSourceCode",
+                "name": "African News Explorer",
+                "description": "Topic classification and a from-scratch hybrid search engine (BM25 + TF-IDF fused with Reciprocal Rank Fusion) for Swahili and English news. MRR@10 of 0.80 and 0.86; topic macro-F1 of 0.79 and 0.92.",
+                "url": "https://github.com/Calvin-Gacheru/african-news-explorer",
+                "author": {
+                  "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
               "item": {
                 "@type": "SoftwareSourceCode",
                 "name": "MyAnalyst — Automated Junior Analyst",
@@ -70,11 +135,11 @@
             },
             {
               "@type": "ListItem",
-              "position": 2,
+              "position": 7,
               "item": {
                 "@type": "SoftwareSourceCode",
                 "name": "MySaidi — AI Productivity Assistant",
-                "description": "A LangGraph agent on Groq that turns natural conversation into edits to your tasks, calendar and habits — shipped as a secure PWA with JWT auth.",
+                "description": "A LangGraph agent on Groq that turns natural conversation into edits to your tasks, calendar and habits, shipped as a secure PWA with JWT auth.",
                 "url": "https://github.com/Calvin-Gacheru/MySaidi",
                 "author": {
                   "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
@@ -83,24 +148,11 @@
             },
             {
               "@type": "ListItem",
-              "position": 3,
+              "position": 8,
               "item": {
                 "@type": "SoftwareSourceCode",
-                "name": "AI Knowledge Retrieval System",
-                "description": "PDFs embedded into pgvector and answered with Groq via LangChain — grounded, context-aware support answers, Dockerised end-to-end.",
-                "url": "https://github.com/Calvin-Gacheru/AI-KNOWLEDGE-RETRIEVAL-SYSTEM",
-                "author": {
-                  "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
-                }
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 4,
-              "item": {
-                "@type": "SoftwareSourceCode",
-                "name": "Maternal Risk Detection System",
-                "description": "Risk scoring on patient vitals for preeclampsia, gestational diabetes and anaemia, with SHAP explanations and automated SMS reminders.",
+                "name": "MamaGuard — Maternal Risk Detection",
+                "description": "Risk scoring on patient vitals for preeclampsia, gestational diabetes and anaemia, with SHAP explanations for every flag and automated SMS follow-ups.",
                 "url": "https://github.com/Calvin-Gacheru/Maternal-Risk-Detection-System",
                 "author": {
                   "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
@@ -109,12 +161,12 @@
             },
             {
               "@type": "ListItem",
-              "position": 5,
+              "position": 9,
               "item": {
                 "@type": "SoftwareSourceCode",
-                "name": "Uber Price Prediction & MLOps",
-                "description": "A tuned Random Forest served through FastAPI behind a Streamlit UI, containerised with automated GitHub Actions CI/CD.",
-                "url": "https://github.com/Calvin-Gacheru/Uber-Price-Prediction",
+                "name": "AI Knowledge Retrieval System",
+                "description": "PDFs embedded into pgvector and answered with Groq via LangChain: grounded support answers with query logging and a feedback loop, Dockerised end to end.",
+                "url": "https://github.com/Calvin-Gacheru/AI-KNOWLEDGE-RETRIEVAL-SYSTEM",
                 "author": {
                   "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
                 }
@@ -122,12 +174,12 @@
             },
             {
               "@type": "ListItem",
-              "position": 6,
+              "position": 10,
               "item": {
                 "@type": "SoftwareSourceCode",
                 "name": "Behavioural Explainer",
-                "description": "Local-first RAG that analyses human-interaction scenarios through a psychological lens — conflicts and behavioural mechanics, never advice.",
-                "url": "https://github.com/Calvin-Gacheru/Behavioural-Explainer/",
+                "description": "Local-first RAG that analyses human-interaction scenarios through a psychological lens: conflicts and behavioural mechanics, never advice.",
+                "url": "https://github.com/Calvin-Gacheru/Behavioural-Explainer",
                 "author": {
                   "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
                 }
@@ -135,20 +187,7 @@
             },
             {
               "@type": "ListItem",
-              "position": 7,
-              "item": {
-                "@type": "SoftwareSourceCode",
-                "name": "LexiAssist — Handwriting Screening Indicator",
-                "description": "A fine-tuned ResNet18 that flags possible dyslexia-related patterns in handwriting, with writer-aware cross-validation, a recall-first threshold and Grad-CAM explanations in a Streamlit app.",
-                "url": "https://github.com/Calvin-Gacheru/LexiAssist",
-                "author": {
-                  "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
-                }
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 8,
+              "position": 11,
               "item": {
                 "@type": "SoftwareSourceCode",
                 "name": "MPALA — Cattle Muzzle Identification",
@@ -161,51 +200,12 @@
             },
             {
               "@type": "ListItem",
-              "position": 9,
-              "item": {
-                "@type": "SoftwareSourceCode",
-                "name": "African Wildlife Classifier",
-                "description": "Big Five species classifier comparing frozen-backbone feature extraction against partial fine-tuning of an ImageNet ResNet50.",
-                "url": "https://github.com/Calvin-Gacheru/african-wildlife-classification",
-                "author": {
-                  "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
-                }
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 10,
-              "item": {
-                "@type": "SoftwareSourceCode",
-                "name": "Deep Learning Notebooks",
-                "description": "MLP, simple CNN and GoogLeNet implementations, with concept notes on convolutions and transfer learning.",
-                "url": "https://github.com/Calvin-Gacheru/Deep-Learning",
-                "author": {
-                  "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
-                }
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 11,
-              "item": {
-                "@type": "SoftwareSourceCode",
-                "name": "Machine Learning Exercises",
-                "description": "Linear regression and spam-email detection, worked end to end.",
-                "url": "https://github.com/Calvin-Gacheru/Machine-Learning-Projects",
-                "author": {
-                  "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
-                }
-              }
-            },
-            {
-              "@type": "ListItem",
               "position": 12,
               "item": {
                 "@type": "SoftwareSourceCode",
-                "name": "Iris Predictive Analytics",
-                "description": "Data cleaning, exploratory analysis and classification on the Iris dataset.",
-                "url": "https://github.com/Calvin-Gacheru/Predictive-Analytics-Iris-Data",
+                "name": "LexiAssist — Handwriting Screening Indicator",
+                "description": "A fine-tuned ResNet18 that flags possible dyslexia-related patterns in handwriting, with writer-aware cross-validation, a recall-first threshold and Grad-CAM explanations in a Streamlit app.",
+                "url": "https://github.com/Calvin-Gacheru/LexiAssist",
                 "author": {
                   "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
                 }
@@ -216,9 +216,9 @@
               "position": 13,
               "item": {
                 "@type": "SoftwareSourceCode",
-                "name": "Diabetes Risk Screening Tool",
-                "description": "Recall-optimised screening that tackles severe class imbalance with SMOTE and class-weighted XGBoost, shipped as a Streamlit app.",
-                "url": "https://github.com/Calvin-Gacheru/Diabetes-Prediction",
+                "name": "African Wildlife Classifier",
+                "description": "Big Five species classifier comparing frozen-backbone feature extraction against full fine-tuning of an ImageNet ResNet50.",
+                "url": "https://github.com/Calvin-Gacheru/african-wildlife-classification",
                 "author": {
                   "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
                 }
@@ -229,9 +229,9 @@
               "position": 14,
               "item": {
                 "@type": "SoftwareSourceCode",
-                "name": "Twitter Entity Sentiment Analysis",
-                "description": "NLP pipeline tracking brand sentiment on X, tuned with GridSearchCV and shipped as a live Streamlit monitor.",
-                "url": "https://github.com/Calvin-Gacheru/Twitter-Tweets-Sentimental-Analysis",
+                "name": "Sequential Modelling with RNNs",
+                "description": "A CNN feature extractor feeding LSTM, GRU and plain RNN layers, compared on classifying the direction of movement in short video-like sequences.",
+                "url": "https://github.com/Calvin-Gacheru/Sequential-Modelling",
                 "author": {
                   "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
                 }
@@ -240,19 +240,6 @@
             {
               "@type": "ListItem",
               "position": 15,
-              "item": {
-                "@type": "SoftwareSourceCode",
-                "name": "Customer Subscription Prediction",
-                "description": "Marketing analytics on bank-campaign data: tuned LightGBM vs a Decision Tree baseline, capturing nearly every real prospect.",
-                "url": "https://github.com/Calvin-Gacheru/Predicting-Customer-Subscription",
-                "author": {
-                  "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
-                }
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 16,
               "item": {
                 "@type": "SoftwareSourceCode",
                 "name": "Stroke Prediction with Bayesian Networks",
@@ -265,12 +252,25 @@
             },
             {
               "@type": "ListItem",
-              "position": 17,
+              "position": 16,
               "item": {
                 "@type": "SoftwareSourceCode",
                 "name": "Lung Cancer Survival Prediction",
-                "description": "Clinical data-mining with engineered comorbidity scores, survival analysis and an interactive Plotly risk dashboard.",
+                "description": "Clinical data mining with engineered comorbidity scores, survival analysis and an interactive Plotly risk dashboard.",
                 "url": "https://github.com/Calvin-Gacheru/Predicting-Lung-Cancer-Survival",
+                "author": {
+                  "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 17,
+              "item": {
+                "@type": "SoftwareSourceCode",
+                "name": "Diabetes Risk Screening Tool",
+                "description": "Recall-optimised screening that tackles severe class imbalance with SMOTE and class-weighted XGBoost (88% recall), shipped as a Streamlit app.",
+                "url": "https://github.com/Calvin-Gacheru/Diabetes-Prediction",
                 "author": {
                   "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
                 }
@@ -281,9 +281,9 @@
               "position": 18,
               "item": {
                 "@type": "SoftwareSourceCode",
-                "name": "ETL Data Engineering",
-                "description": "Custom pipelines automating extract, transform and load with validation, logging and scheduling for repeatable delivery.",
-                "url": "https://github.com/Calvin-Gacheru/ETL-Pipeline",
+                "name": "Uber Price Prediction & MLOps",
+                "description": "A Random Forest (R² 0.985 across 5-fold CV on 93k rides) served through FastAPI behind a Streamlit UI, multi-container Docker, with GitHub Actions CI.",
+                "url": "https://github.com/Calvin-Gacheru/Uber-Price-Prediction",
                 "author": {
                   "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
                 }
@@ -294,9 +294,9 @@
               "position": 19,
               "item": {
                 "@type": "SoftwareSourceCode",
-                "name": "Exploratory Data Analysis",
-                "description": "EDA across multiple datasets surfacing business-ready insights, paired with stakeholder-facing Power BI dashboards.",
-                "url": "https://github.com/Calvin-Gacheru/Business-Intelligence-And-Visualization",
+                "name": "Brand Sentiment on X",
+                "description": "NLP pipeline tracking brand sentiment on X (Twitter) posts, tuned with GridSearchCV to 93% F1 and shipped as a Streamlit monitor.",
+                "url": "https://github.com/Calvin-Gacheru/Twitter-Tweets-Sentimental-Analysis",
                 "author": {
                   "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
                 }
@@ -308,7 +308,7 @@
               "item": {
                 "@type": "SoftwareSourceCode",
                 "name": "Global Air Quality Analysis",
-                "description": "OpenAQ data on pollutant trends across regions, with heatmaps, time-series views and an AQI forecasting model.",
+                "description": "OpenAQ data on pollutant trends across regions, with heatmaps, time-series views and an AQI forecasting model (group project).",
                 "url": "https://github.com/Calvin-Gacheru/Air-Quality-Analysis",
                 "author": {
                   "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
@@ -318,6 +318,19 @@
             {
               "@type": "ListItem",
               "position": 21,
+              "item": {
+                "@type": "SoftwareSourceCode",
+                "name": "Business Intelligence & Visualisation",
+                "description": "Exploratory analysis across multiple datasets, turned into stakeholder-facing Power BI dashboards.",
+                "url": "https://github.com/Calvin-Gacheru/Business-Intelligence-And-Visualization",
+                "author": {
+                  "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 22,
               "item": {
                 "@type": "SoftwareSourceCode",
                 "name": "Market-Basket Association Rules",
@@ -330,25 +343,12 @@
             },
             {
               "@type": "ListItem",
-              "position": 22,
-              "item": {
-                "@type": "SoftwareSourceCode",
-                "name": "Data Warehousing & Mining",
-                "description": "Star-schema design, then clustering, classification and association-rule mining on Iris and synthetic transactions.",
-                "url": "https://github.com/Calvin-Gacheru/Data-Warehousing-and-Mining",
-                "author": {
-                  "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
-                }
-              }
-            },
-            {
-              "@type": "ListItem",
               "position": 23,
               "item": {
                 "@type": "SoftwareSourceCode",
-                "name": "Sales-Order ETL to Parquet",
-                "description": "Extracts raw sales-order CSVs, cleanses and enriches them, then loads to Parquet for analysis.",
-                "url": "https://github.com/Calvin-Gacheru/ETL-Process",
+                "name": "Data Warehousing & Mining",
+                "description": "Star-schema design, then clustering, classification and association-rule mining on transaction data.",
+                "url": "https://github.com/Calvin-Gacheru/Data-Warehousing-and-Mining",
                 "author": {
                   "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
                 }
@@ -359,86 +359,9 @@
               "position": 24,
               "item": {
                 "@type": "SoftwareSourceCode",
-                "name": "World Population Visualisations",
-                "description": "World population by continent, 1970–2022, explored across categorical and continuous variables.",
-                "url": "https://github.com/Calvin-Gacheru/Data-Visualizations",
-                "author": {
-                  "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
-                }
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 25,
-              "item": {
-                "@type": "SoftwareSourceCode",
-                "name": "Secure Cloud Storage Architecture",
-                "description": "Hardened MinIO in Docker with TLS transport, IAM/RBAC policies and KMS server-side encryption, validated on 100,000 synthetic records.",
-                "url": "https://github.com/Calvin-Gacheru/Secure-Cloud-Storage",
-                "author": {
-                  "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
-                }
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 26,
-              "item": {
-                "@type": "SoftwareSourceCode",
-                "name": "BikBat Insurance",
-                "description": "Full business website delivered end-to-end for a live client — domain, DNS, hosting and conversion-focused content.",
-                "url": "https://bikbatinsurance.com",
-                "author": {
-                  "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
-                }
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 27,
-              "item": {
-                "@type": "SoftwareSourceCode",
-                "name": "NewsWire — Content Distribution Platform",
-                "description": "Press-release submissions and feed-collected content go through an audited editorial review queue before publishing to the site, RSS/Atom and an API. Background worker with retry and backoff.",
-                "author": {
-                  "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
-                }
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 28,
-              "item": {
-                "@type": "SoftwareSourceCode",
-                "name": "Arcade Kenya",
-                "description": "A live multi-game entertainment platform with rich animation and a strong brand identity, built from scratch.",
-                "url": "https://arcadekenya.com/",
-                "author": {
-                  "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
-                }
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 29,
-              "item": {
-                "@type": "SoftwareSourceCode",
-                "name": "Valen Time Love",
-                "description": "A bespoke, personalised web experience built from a custom client brief.",
-                "url": "https://calvin-gacheru.github.io/Valen_Time_Love/",
-                "author": {
-                  "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
-                }
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 30,
-              "item": {
-                "@type": "SoftwareSourceCode",
-                "name": "WebCraft — Website Brochure",
-                "description": "A responsive brochure-site template engineered for fast customisation across business verticals.",
-                "url": "https://calvin-gacheru.github.io/WebsiteBrochure/",
+                "name": "ETL Pipeline",
+                "description": "Full and incremental extraction with validation and logging, built for repeatable analysis-ready data.",
+                "url": "https://github.com/Calvin-Gacheru/ETL-Pipeline",
                 "author": {
                   "@id": "https://calvin-gacheru.github.io/MyPortfolio/#person"
                 }
@@ -555,34 +478,82 @@
       <div class="container">
         <header class="section-head reveal">
           <p class="eyebrow mono">01 — Projects</p>
-          <h1 class="section-title" id="projects-title">Everything I’ve <em class="serif">built</em>.</h1>
-          <p class="section-sub">Agentic AI, machine learning, data engineering, security and web. The four featured projects are written up as case studies on the <a class="inline-link" href="index.html#work">home page</a>.</p>
+          <h1 class="section-title" id="projects-title">Data science &amp; AI, <em class="serif">built</em>.</h1>
+          <p class="section-sub">Data science and AI engineering: machine learning, NLP and search, analytics and forecasting, agents and RAG. The eight featured projects are written up as model cards on the <a class="inline-link" href="index.html#work">home page</a>.</p>
         </header>
 
         <dl class="spec spec-page glass mono reveal" aria-label="Project registry summary">
-          <div class="spec-head"><span>registry.yaml</span><span class="spec-ver">30 entries</span></div>
-          <div><dt>agentic_ai</dt><dd>4</dd></div>
-          <div><dt>machine_learning</dt><dd>13</dd></div>
-          <div><dt>data</dt><dd>7</dd></div>
-          <div><dt>security</dt><dd>1</dd></div>
-          <div><dt>web</dt><dd>5</dd></div>
-          <div><dt>full_case_studies</dt><dd>4 · on the home page</dd></div>
+          <div class="spec-head"><span>registry.yaml</span><span class="spec-ver">24 entries</span></div>
+          <div><dt>ai_engineering</dt><dd>4</dd></div>
+          <div><dt>machine_learning</dt><dd>10</dd></div>
+          <div><dt>nlp_and_search</dt><dd>3</dd></div>
+          <div><dt>analytics_and_forecasting</dt><dd>7</dd></div>
+          <div><dt>featured</dt><dd>8 · on the home page</dd></div>
         </dl>
 
         <div class="filters reveal" role="group" aria-label="Filter projects by category">
           <button type="button" class="filter glass" data-filter="all" aria-pressed="true">All</button>
-          <button type="button" class="filter glass" data-filter="ai" aria-pressed="false">Agentic AI</button>
+          <button type="button" class="filter glass" data-filter="ai" aria-pressed="false">AI engineering</button>
           <button type="button" class="filter glass" data-filter="ml" aria-pressed="false">Machine learning</button>
-          <button type="button" class="filter glass" data-filter="data" aria-pressed="false">Data</button>
-          <button type="button" class="filter glass" data-filter="security" aria-pressed="false">Security</button>
-          <button type="button" class="filter glass" data-filter="web" aria-pressed="false">Web</button>
+          <button type="button" class="filter glass" data-filter="nlp" aria-pressed="false">NLP &amp; search</button>
+          <button type="button" class="filter glass" data-filter="data" aria-pressed="false">Analytics &amp; forecasting</button>
         </div>
-        <p class="filter-status mono" id="filter-status" aria-live="polite">Showing 30 projects</p>
+        <p class="filter-status mono" id="filter-status" aria-live="polite">Showing 24 projects</p>
 
         <ul class="index glass reveal" id="project-index">
 
+          <li class="row" data-cat="ml">
+            <span class="row-cat mono"><span class="row-id">P-01</span>Featured · Propensity modelling</span>
+            <div class="row-main">
+              <h2 class="row-title">Bank Marketing Targeting — Who Should a Bank Call?</h2>
+              <p class="row-desc">Propensity model on 41,188 real telemarketing calls with the leaky call-duration feature removed. Turns calibrated probabilities into profit-optimal call lists (+81% profit with 72% fewer calls) and stress-tests the model across the 2008 financial crisis.</p>
+              <ul class="tags mono"><li>LightGBM</li><li>Calibration</li><li>Profit curves</li><li>FastAPI</li><li>Docker</li></ul>
+            </div>
+            <a class="row-link" href="https://github.com/Calvin-Gacheru/bank-marketing-targeting" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </li>
+
+          <li class="row" data-cat="data">
+            <span class="row-cat mono"><span class="row-id">P-02</span>Featured · Statistics &amp; ML</span>
+            <div class="row-main">
+              <h2 class="row-title">Financial Inclusion in East Africa</h2>
+              <p class="row-desc">Who is banked in Kenya, Rwanda, Tanzania and Uganda, and why? Adjusted gaps from logistic regression with robust errors on 23,524 survey respondents, plus a calibrated model of account ownership (ROC-AUC 0.867) served as an API.</p>
+              <ul class="tags mono"><li>Statistical inference</li><li>LightGBM</li><li>FastAPI</li><li>pandera</li></ul>
+            </div>
+            <a class="row-link" href="https://github.com/Calvin-Gacheru/financial-inclusion-east-africa" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </li>
+
+          <li class="row" data-cat="data">
+            <span class="row-cat mono"><span class="row-id">P-03</span>Featured · Forecasting</span>
+            <div class="row-main">
+              <h2 class="row-title">Africa Energy &amp; CO₂ to 2030</h2>
+              <p class="row-desc">Electricity, CO₂ and renewables forecasts for all 54 African countries. Five methods compared on 41,310 rolling-origin backtested forecasts, with intervals built from real past errors and a pipeline that re-runs every week.</p>
+              <ul class="tags mono"><li>Time series</li><li>LightGBM</li><li>ETS</li><li>GitHub Actions</li></ul>
+            </div>
+            <a class="row-link" href="https://github.com/Calvin-Gacheru/africa-energy-forecast" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </li>
+
+          <li class="row" data-cat="nlp">
+            <span class="row-cat mono"><span class="row-id">P-04</span>Featured · NLP</span>
+            <div class="row-main">
+              <h2 class="row-title">Swahili Sentiment API</h2>
+              <p class="row-desc">Sentiment analysis for Swahili, Sheng and code-mixed tweets (AfriSenti). Six models compared under stratified cross-validation; macro-F1 is twice the baseline and 83% accurate on confident predictions. Dockerised FastAPI with drift monitoring.</p>
+              <ul class="tags mono"><li>NLP</li><li>scikit-learn</li><li>FastAPI</li><li>Docker</li><li>Prometheus</li></ul>
+            </div>
+            <a class="row-link" href="https://github.com/Calvin-Gacheru/swahili-sentiment-api" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </li>
+
+          <li class="row" data-cat="nlp">
+            <span class="row-cat mono"><span class="row-id">P-05</span>Featured · Search &amp; NLP</span>
+            <div class="row-main">
+              <h2 class="row-title">African News Explorer</h2>
+              <p class="row-desc">Topic classification and a from-scratch hybrid search engine (BM25 + TF-IDF fused with Reciprocal Rank Fusion) for Swahili and English news. MRR@10 of 0.80 and 0.86; topic macro-F1 of 0.79 and 0.92.</p>
+              <ul class="tags mono"><li>BM25</li><li>Information retrieval</li><li>scikit-learn</li><li>FastAPI</li></ul>
+            </div>
+            <a class="row-link" href="https://github.com/Calvin-Gacheru/african-news-explorer" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </li>
+
           <li class="row" data-cat="ai">
-            <span class="row-cat mono"><span class="row-id">P-01</span>Featured · Agentic AI</span>
+            <span class="row-cat mono"><span class="row-id">P-06</span>Featured · Agentic AI</span>
             <div class="row-main">
               <h2 class="row-title">MyAnalyst — Automated Junior Analyst</h2>
               <p class="row-desc">Upload spreadsheets and documents into one workspace; a LangGraph agent runs proactive EDA and forecasting, answers questions with self-correcting code in a network-isolated Docker sandbox, and cites pgvector RAG over the documents.</p>
@@ -592,67 +563,47 @@
           </li>
 
           <li class="row" data-cat="ai">
-            <span class="row-cat mono"><span class="row-id">P-02</span>Featured · Agentic AI</span>
+            <span class="row-cat mono"><span class="row-id">P-07</span>Featured · Agentic AI</span>
             <div class="row-main">
               <h2 class="row-title">MySaidi — AI Productivity Assistant</h2>
-              <p class="row-desc">A LangGraph agent on Groq that turns natural conversation into edits to your tasks, calendar and habits — shipped as a secure PWA with JWT auth.</p>
-              <ul class="tags mono"><li>Python</li><li>FastAPI</li><li>LangGraph</li><li>Groq</li><li>PostgreSQL</li></ul>
+              <p class="row-desc">A LangGraph agent on Groq that turns natural conversation into edits to your tasks, calendar and habits, shipped as a secure PWA with JWT auth.</p>
+              <ul class="tags mono"><li>LangGraph</li><li>Groq</li><li>FastAPI</li><li>PostgreSQL</li></ul>
             </div>
             <a class="row-link" href="https://github.com/Calvin-Gacheru/MySaidi" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </li>
 
+          <li class="row" data-cat="ml">
+            <span class="row-cat mono"><span class="row-id">P-08</span>Featured · Explainable ML</span>
+            <div class="row-main">
+              <h2 class="row-title">MamaGuard — Maternal Risk Detection</h2>
+              <p class="row-desc">Risk scoring on patient vitals for preeclampsia, gestational diabetes and anaemia, with SHAP explanations for every flag and automated SMS follow-ups.</p>
+              <ul class="tags mono"><li>XGBoost</li><li>SHAP</li><li>Streamlit</li><li>Africa's Talking</li></ul>
+            </div>
+            <a class="row-link" href="https://github.com/Calvin-Gacheru/Maternal-Risk-Detection-System" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </li>
+
           <li class="row" data-cat="ai">
-            <span class="row-cat mono"><span class="row-id">P-03</span>RAG</span>
+            <span class="row-cat mono"><span class="row-id">P-09</span>RAG</span>
             <div class="row-main">
               <h2 class="row-title">AI Knowledge Retrieval System</h2>
-              <p class="row-desc">PDFs embedded into pgvector and answered with Groq via LangChain — grounded, context-aware support answers, Dockerised end-to-end.</p>
+              <p class="row-desc">PDFs embedded into pgvector and answered with Groq via LangChain: grounded support answers with query logging and a feedback loop, Dockerised end to end.</p>
               <ul class="tags mono"><li>LangChain</li><li>pgvector</li><li>FastAPI</li><li>Docker</li></ul>
             </div>
             <a class="row-link" href="https://github.com/Calvin-Gacheru/AI-KNOWLEDGE-RETRIEVAL-SYSTEM" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </li>
 
-          <li class="row" data-cat="ml">
-            <span class="row-cat mono"><span class="row-id">P-04</span>Featured · Explainable ML</span>
-            <div class="row-main">
-              <h2 class="row-title">Maternal Risk Detection System</h2>
-              <p class="row-desc">Risk scoring on patient vitals for preeclampsia, gestational diabetes and anaemia, with SHAP explanations and automated SMS reminders.</p>
-              <ul class="tags mono"><li>Python</li><li>SHAP</li><li>APScheduler</li><li>Streamlit</li></ul>
-            </div>
-            <a class="row-link" href="https://github.com/Calvin-Gacheru/Maternal-Risk-Detection-System" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          </li>
-
-          <li class="row" data-cat="ml">
-            <span class="row-cat mono"><span class="row-id">P-05</span>Featured · MLOps</span>
-            <div class="row-main">
-              <h2 class="row-title">Uber Price Prediction &amp; MLOps</h2>
-              <p class="row-desc">A tuned Random Forest served through FastAPI behind a Streamlit UI, containerised with automated GitHub Actions CI/CD.</p>
-              <ul class="tags mono"><li>scikit-learn</li><li>FastAPI</li><li>Docker</li><li>GitHub Actions</li></ul>
-            </div>
-            <a class="row-link" href="https://github.com/Calvin-Gacheru/Uber-Price-Prediction" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          </li>
-
           <li class="row" data-cat="ai">
-            <span class="row-cat mono"><span class="row-id">P-06</span>Agentic AI</span>
+            <span class="row-cat mono"><span class="row-id">P-10</span>RAG · Local-first</span>
             <div class="row-main">
               <h2 class="row-title">Behavioural Explainer</h2>
-              <p class="row-desc">Local-first RAG that analyses human-interaction scenarios through a psychological lens — conflicts and behavioural mechanics, never advice.</p>
-              <ul class="tags mono"><li>Ollama</li><li>Llama 3.1</li><li>Qdrant</li><li>Docker</li></ul>
+              <p class="row-desc">Local-first RAG that analyses human-interaction scenarios through a psychological lens: conflicts and behavioural mechanics, never advice.</p>
+              <ul class="tags mono"><li>Ollama</li><li>Llama 3.1</li><li>Qdrant</li><li>Typer</li></ul>
             </div>
-            <a class="row-link" href="https://github.com/Calvin-Gacheru/Behavioural-Explainer/" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="row-link" href="https://github.com/Calvin-Gacheru/Behavioural-Explainer" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </li>
 
           <li class="row" data-cat="ml">
-            <span class="row-cat mono"><span class="row-id">P-07</span>ML · Computer vision</span>
-            <div class="row-main">
-              <h2 class="row-title">LexiAssist — Handwriting Screening Indicator</h2>
-              <p class="row-desc">A fine-tuned ResNet18 that flags possible dyslexia-related patterns in handwriting, with writer-aware cross-validation, a recall-first threshold and Grad-CAM explanations in a Streamlit app.</p>
-              <ul class="tags mono"><li>PyTorch</li><li>ResNet18</li><li>Grad-CAM</li><li>Streamlit</li></ul>
-            </div>
-            <a class="row-link" href="https://github.com/Calvin-Gacheru/LexiAssist" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          </li>
-
-          <li class="row" data-cat="ml">
-            <span class="row-cat mono"><span class="row-id">P-08</span>ML · Computer vision</span>
+            <span class="row-cat mono"><span class="row-id">P-11</span>Computer vision · Re-identification</span>
             <div class="row-main">
               <h2 class="row-title">MPALA — Cattle Muzzle Identification</h2>
               <p class="row-desc">Identifies individual cows from a muzzle photo, like a fingerprint: YOLO finds the muzzle, a ResNet50 embedding matches it to registered animals. 90.4% rank-1 on 39 cows never seen in training. Team project with Lesala.</p>
@@ -662,127 +613,107 @@
           </li>
 
           <li class="row" data-cat="ml">
-            <span class="row-cat mono"><span class="row-id">P-09</span>ML · Transfer learning</span>
+            <span class="row-cat mono"><span class="row-id">P-12</span>Computer vision · Explainable</span>
+            <div class="row-main">
+              <h2 class="row-title">LexiAssist — Handwriting Screening Indicator</h2>
+              <p class="row-desc">A fine-tuned ResNet18 that flags possible dyslexia-related patterns in handwriting, with writer-aware cross-validation, a recall-first threshold and Grad-CAM explanations in a Streamlit app.</p>
+              <ul class="tags mono"><li>PyTorch</li><li>ResNet18</li><li>Grad-CAM</li><li>Streamlit</li></ul>
+            </div>
+            <a class="row-link" href="https://github.com/Calvin-Gacheru/LexiAssist" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </li>
+
+          <li class="row" data-cat="ml">
+            <span class="row-cat mono"><span class="row-id">P-13</span>Computer vision · Transfer learning</span>
             <div class="row-main">
               <h2 class="row-title">African Wildlife Classifier</h2>
-              <p class="row-desc">Big Five species classifier comparing frozen-backbone feature extraction against partial fine-tuning of an ImageNet ResNet50.</p>
+              <p class="row-desc">Big Five species classifier comparing frozen-backbone feature extraction against full fine-tuning of an ImageNet ResNet50.</p>
               <ul class="tags mono"><li>TensorFlow</li><li>ResNet50</li><li>Transfer learning</li></ul>
             </div>
             <a class="row-link" href="https://github.com/Calvin-Gacheru/african-wildlife-classification" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </li>
 
           <li class="row" data-cat="ml">
-            <span class="row-cat mono"><span class="row-id">P-10</span>ML · Study notes</span>
+            <span class="row-cat mono"><span class="row-id">P-14</span>Deep learning · Sequences</span>
             <div class="row-main">
-              <h2 class="row-title">Deep Learning Notebooks</h2>
-              <p class="row-desc">MLP, simple CNN and GoogLeNet implementations, with concept notes on convolutions and transfer learning.</p>
-              <ul class="tags mono"><li>Python</li><li>CNN</li><li>Deep learning</li></ul>
+              <h2 class="row-title">Sequential Modelling with RNNs</h2>
+              <p class="row-desc">A CNN feature extractor feeding LSTM, GRU and plain RNN layers, compared on classifying the direction of movement in short video-like sequences.</p>
+              <ul class="tags mono"><li>CNN</li><li>LSTM</li><li>GRU</li></ul>
             </div>
-            <a class="row-link" href="https://github.com/Calvin-Gacheru/Deep-Learning" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="row-link" href="https://github.com/Calvin-Gacheru/Sequential-Modelling" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </li>
 
           <li class="row" data-cat="ml">
-            <span class="row-cat mono"><span class="row-id">P-11</span>ML · Exercises</span>
-            <div class="row-main">
-              <h2 class="row-title">Machine Learning Exercises</h2>
-              <p class="row-desc">Linear regression and spam-email detection, worked end to end.</p>
-              <ul class="tags mono"><li>Python</li><li>scikit-learn</li></ul>
-            </div>
-            <a class="row-link" href="https://github.com/Calvin-Gacheru/Machine-Learning-Projects" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          </li>
-
-          <li class="row" data-cat="ml">
-            <span class="row-cat mono"><span class="row-id">P-12</span>ML · Classification</span>
-            <div class="row-main">
-              <h2 class="row-title">Iris Predictive Analytics</h2>
-              <p class="row-desc">Data cleaning, exploratory analysis and classification on the Iris dataset.</p>
-              <ul class="tags mono"><li>Python</li><li>scikit-learn</li><li>EDA</li></ul>
-            </div>
-            <a class="row-link" href="https://github.com/Calvin-Gacheru/Predictive-Analytics-Iris-Data" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          </li>
-
-          <li class="row" data-cat="ml">
-            <span class="row-cat mono"><span class="row-id">P-13</span>ML · Imbalanced data</span>
-            <div class="row-main">
-              <h2 class="row-title">Diabetes Risk Screening Tool</h2>
-              <p class="row-desc">Recall-optimised screening that tackles severe class imbalance with SMOTE and class-weighted XGBoost, shipped as a Streamlit app.</p>
-              <ul class="tags mono"><li>XGBoost</li><li>SMOTE</li><li>scikit-learn</li><li>Streamlit</li></ul>
-            </div>
-            <a class="row-link" href="https://github.com/Calvin-Gacheru/Diabetes-Prediction" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          </li>
-
-          <li class="row" data-cat="ml">
-            <span class="row-cat mono"><span class="row-id">P-14</span>ML · NLP</span>
-            <div class="row-main">
-              <h2 class="row-title">Twitter Entity Sentiment Analysis</h2>
-              <p class="row-desc">NLP pipeline tracking brand sentiment on X, tuned with GridSearchCV and shipped as a live Streamlit monitor.</p>
-              <ul class="tags mono"><li>NLP</li><li>scikit-learn</li><li>GridSearchCV</li><li>Streamlit</li></ul>
-            </div>
-            <a class="row-link" href="https://github.com/Calvin-Gacheru/Twitter-Tweets-Sentimental-Analysis" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          </li>
-
-          <li class="row" data-cat="ml">
-            <span class="row-cat mono"><span class="row-id">P-15</span>ML · Marketing analytics</span>
-            <div class="row-main">
-              <h2 class="row-title">Customer Subscription Prediction</h2>
-              <p class="row-desc">Marketing analytics on bank-campaign data: tuned LightGBM vs a Decision Tree baseline, capturing nearly every real prospect.</p>
-              <ul class="tags mono"><li>LightGBM</li><li>GridSearchCV</li><li>Power BI</li></ul>
-            </div>
-            <a class="row-link" href="https://github.com/Calvin-Gacheru/Predicting-Customer-Subscription" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          </li>
-
-          <li class="row" data-cat="ml">
-            <span class="row-cat mono"><span class="row-id">P-16</span>ML · Probabilistic</span>
+            <span class="row-cat mono"><span class="row-id">P-15</span>Probabilistic ML</span>
             <div class="row-main">
               <h2 class="row-title">Stroke Prediction with Bayesian Networks</h2>
               <p class="row-desc">Causal DAG over clinical and lifestyle data, exact inference via Variable Elimination, structure validated with BIC/BDeu.</p>
-              <ul class="tags mono"><li>pgmpy</li><li>pandas</li><li>Bayesian inference</li></ul>
+              <ul class="tags mono"><li>pgmpy</li><li>Bayesian inference</li><li>pandas</li></ul>
             </div>
             <a class="row-link" href="https://github.com/Calvin-Gacheru/Bayesian-Networks" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </li>
 
           <li class="row" data-cat="ml">
-            <span class="row-cat mono"><span class="row-id">P-17</span>ML · Survival</span>
+            <span class="row-cat mono"><span class="row-id">P-16</span>ML · Survival analysis</span>
             <div class="row-main">
               <h2 class="row-title">Lung Cancer Survival Prediction</h2>
-              <p class="row-desc">Clinical data-mining with engineered comorbidity scores, survival analysis and an interactive Plotly risk dashboard.</p>
+              <p class="row-desc">Clinical data mining with engineered comorbidity scores, survival analysis and an interactive Plotly risk dashboard.</p>
               <ul class="tags mono"><li>scikit-learn</li><li>lifelines</li><li>Plotly</li></ul>
             </div>
             <a class="row-link" href="https://github.com/Calvin-Gacheru/Predicting-Lung-Cancer-Survival" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </li>
 
-          <li class="row" data-cat="data">
-            <span class="row-cat mono"><span class="row-id">P-18</span>Data engineering</span>
+          <li class="row" data-cat="ml">
+            <span class="row-cat mono"><span class="row-id">P-17</span>ML · Imbalanced data</span>
             <div class="row-main">
-              <h2 class="row-title">ETL Data Engineering</h2>
-              <p class="row-desc">Custom pipelines automating extract, transform and load with validation, logging and scheduling for repeatable delivery.</p>
-              <ul class="tags mono"><li>Python</li><li>SQL</li><li>pandas</li></ul>
+              <h2 class="row-title">Diabetes Risk Screening Tool</h2>
+              <p class="row-desc">Recall-optimised screening that tackles severe class imbalance with SMOTE and class-weighted XGBoost (88% recall), shipped as a Streamlit app.</p>
+              <ul class="tags mono"><li>XGBoost</li><li>SMOTE</li><li>Streamlit</li></ul>
             </div>
-            <a class="row-link" href="https://github.com/Calvin-Gacheru/ETL-Pipeline" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="row-link" href="https://github.com/Calvin-Gacheru/Diabetes-Prediction" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </li>
+
+          <li class="row" data-cat="ml">
+            <span class="row-cat mono"><span class="row-id">P-18</span>ML · MLOps</span>
+            <div class="row-main">
+              <h2 class="row-title">Uber Price Prediction &amp; MLOps</h2>
+              <p class="row-desc">A Random Forest (R² 0.985 across 5-fold CV on 93k rides) served through FastAPI behind a Streamlit UI, multi-container Docker, with GitHub Actions CI.</p>
+              <ul class="tags mono"><li>scikit-learn</li><li>FastAPI</li><li>Docker</li><li>GitHub Actions</li></ul>
+            </div>
+            <a class="row-link" href="https://github.com/Calvin-Gacheru/Uber-Price-Prediction" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </li>
+
+          <li class="row" data-cat="nlp">
+            <span class="row-cat mono"><span class="row-id">P-19</span>NLP · Sentiment</span>
+            <div class="row-main">
+              <h2 class="row-title">Brand Sentiment on X</h2>
+              <p class="row-desc">NLP pipeline tracking brand sentiment on X (Twitter) posts, tuned with GridSearchCV to 93% F1 and shipped as a Streamlit monitor.</p>
+              <ul class="tags mono"><li>NLP</li><li>scikit-learn</li><li>Streamlit</li></ul>
+            </div>
+            <a class="row-link" href="https://github.com/Calvin-Gacheru/Twitter-Tweets-Sentimental-Analysis" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </li>
 
           <li class="row" data-cat="data">
-            <span class="row-cat mono"><span class="row-id">P-19</span>Analytics · BI</span>
-            <div class="row-main">
-              <h2 class="row-title">Exploratory Data Analysis</h2>
-              <p class="row-desc">EDA across multiple datasets surfacing business-ready insights, paired with stakeholder-facing Power BI dashboards.</p>
-              <ul class="tags mono"><li>pandas</li><li>Power BI</li><li>Matplotlib</li></ul>
-            </div>
-            <a class="row-link" href="https://github.com/Calvin-Gacheru/Business-Intelligence-And-Visualization" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          </li>
-
-          <li class="row" data-cat="data">
-            <span class="row-cat mono"><span class="row-id">P-20</span>Analytics · Forecast</span>
+            <span class="row-cat mono"><span class="row-id">P-20</span>Analytics · Forecasting</span>
             <div class="row-main">
               <h2 class="row-title">Global Air Quality Analysis</h2>
-              <p class="row-desc">OpenAQ data on pollutant trends across regions, with heatmaps, time-series views and an AQI forecasting model.</p>
+              <p class="row-desc">OpenAQ data on pollutant trends across regions, with heatmaps, time-series views and an AQI forecasting model (group project).</p>
               <ul class="tags mono"><li>pandas</li><li>Seaborn</li><li>scikit-learn</li><li>OpenAQ</li></ul>
             </div>
             <a class="row-link" href="https://github.com/Calvin-Gacheru/Air-Quality-Analysis" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </li>
 
           <li class="row" data-cat="data">
-            <span class="row-cat mono"><span class="row-id">P-21</span>Data mining</span>
+            <span class="row-cat mono"><span class="row-id">P-21</span>Analytics · BI</span>
+            <div class="row-main">
+              <h2 class="row-title">Business Intelligence &amp; Visualisation</h2>
+              <p class="row-desc">Exploratory analysis across multiple datasets, turned into stakeholder-facing Power BI dashboards.</p>
+              <ul class="tags mono"><li>pandas</li><li>Power BI</li><li>Matplotlib</li></ul>
+            </div>
+            <a class="row-link" href="https://github.com/Calvin-Gacheru/Business-Intelligence-And-Visualization" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </li>
+
+          <li class="row" data-cat="data">
+            <span class="row-cat mono"><span class="row-id">P-22</span>Data mining · Recommenders</span>
             <div class="row-main">
               <h2 class="row-title">Market-Basket Association Rules</h2>
               <p class="row-desc">Apriori association rules (support, confidence, lift) on simulated grocery transactions, plus a recommender-systems notebook.</p>
@@ -792,95 +723,23 @@
           </li>
 
           <li class="row" data-cat="data">
-            <span class="row-cat mono"><span class="row-id">P-22</span>Data warehousing</span>
+            <span class="row-cat mono"><span class="row-id">P-23</span>Data warehousing · Mining</span>
             <div class="row-main">
               <h2 class="row-title">Data Warehousing &amp; Mining</h2>
-              <p class="row-desc">Star-schema design, then clustering, classification and association-rule mining on Iris and synthetic transactions.</p>
+              <p class="row-desc">Star-schema design, then clustering, classification and association-rule mining on transaction data.</p>
               <ul class="tags mono"><li>SQL</li><li>Star schema</li><li>Clustering</li></ul>
             </div>
             <a class="row-link" href="https://github.com/Calvin-Gacheru/Data-Warehousing-and-Mining" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </li>
 
           <li class="row" data-cat="data">
-            <span class="row-cat mono"><span class="row-id">P-23</span>Data engineering</span>
+            <span class="row-cat mono"><span class="row-id">P-24</span>Data engineering</span>
             <div class="row-main">
-              <h2 class="row-title">Sales-Order ETL to Parquet</h2>
-              <p class="row-desc">Extracts raw sales-order CSVs, cleanses and enriches them, then loads to Parquet for analysis.</p>
-              <ul class="tags mono"><li>Python</li><li>pandas</li><li>Parquet</li></ul>
+              <h2 class="row-title">ETL Pipeline</h2>
+              <p class="row-desc">Full and incremental extraction with validation and logging, built for repeatable analysis-ready data.</p>
+              <ul class="tags mono"><li>Python</li><li>SQL</li><li>pandas</li></ul>
             </div>
-            <a class="row-link" href="https://github.com/Calvin-Gacheru/ETL-Process" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          </li>
-
-          <li class="row" data-cat="data">
-            <span class="row-cat mono"><span class="row-id">P-24</span>Data visualisation</span>
-            <div class="row-main">
-              <h2 class="row-title">World Population Visualisations</h2>
-              <p class="row-desc">World population by continent, 1970–2022, explored across categorical and continuous variables.</p>
-              <ul class="tags mono"><li>Matplotlib</li><li>Seaborn</li></ul>
-            </div>
-            <a class="row-link" href="https://github.com/Calvin-Gacheru/Data-Visualizations" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          </li>
-
-          <li class="row" data-cat="security">
-            <span class="row-cat mono"><span class="row-id">P-25</span>Security · 100k records</span>
-            <div class="row-main">
-              <h2 class="row-title">Secure Cloud Storage Architecture</h2>
-              <p class="row-desc">Hardened MinIO in Docker with TLS transport, IAM/RBAC policies and KMS server-side encryption, validated on 100,000 synthetic records.</p>
-              <ul class="tags mono"><li>MinIO</li><li>Docker</li><li>TLS</li><li>IAM/RBAC</li></ul>
-            </div>
-            <a class="row-link" href="https://github.com/Calvin-Gacheru/Secure-Cloud-Storage" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          </li>
-
-          <li class="row" data-cat="web">
-            <span class="row-cat mono"><span class="row-id">P-26</span>Web · Live client</span>
-            <div class="row-main">
-              <h2 class="row-title">BikBat Insurance</h2>
-              <p class="row-desc">Full business website delivered end-to-end for a live client — domain, DNS, hosting and conversion-focused content.</p>
-              <ul class="tags mono"><li>HTML/CSS/JS</li><li>DNS &amp; hosting</li></ul>
-            </div>
-            <a class="row-link" href="https://bikbatinsurance.com" target="_blank" rel="noopener">Live site<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          </li>
-
-          <li class="row" data-cat="web">
-            <span class="row-cat mono"><span class="row-id">P-27</span>Platform · Django</span>
-            <div class="row-main">
-              <h2 class="row-title">NewsWire — Content Distribution Platform</h2>
-              <p class="row-desc">Press-release submissions and feed-collected content go through an audited editorial review queue before publishing to the site, RSS/Atom and an API. Background worker with retry and backoff.</p>
-              <ul class="tags mono"><li>Django</li><li>PostgreSQL</li><li>Docker</li><li>pytest</li></ul>
-            </div>
-            <span class="row-link row-private">Private repo</span>
-          </li>
-
-          <li class="row" data-cat="web">
-            <span class="row-cat mono"><span class="row-id">P-28</span>Web · Live</span>
-            <div class="row-main">
-              <h2 class="row-title">Arcade Kenya</h2>
-              <p class="row-desc">A live multi-game entertainment platform with rich animation and a strong brand identity, built from scratch.</p>
-              <ul class="tags mono"><li>JavaScript</li><li>Animation</li></ul>
-            </div>
-            <span class="row-links">
-              <a class="row-link" href="https://arcadekenya.com/" target="_blank" rel="noopener">Live<span class="sr-only"> site (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-            </span>
-          </li>
-
-          <li class="row" data-cat="web">
-            <span class="row-cat mono"><span class="row-id">P-29</span>Web · Custom</span>
-            <div class="row-main">
-              <h2 class="row-title">Valen Time Love</h2>
-              <p class="row-desc">A bespoke, personalised web experience built from a custom client brief.</p>
-              <ul class="tags mono"><li>JavaScript</li><li>Custom UX</li></ul>
-            </div>
-            <a class="row-link" href="https://calvin-gacheru.github.io/Valen_Time_Love/" target="_blank" rel="noopener">Live site<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          </li>
-
-          <li class="row" data-cat="web">
-            <span class="row-cat mono"><span class="row-id">P-30</span>Web · Template</span>
-            <div class="row-main">
-              <h2 class="row-title">WebCraft — Website Brochure</h2>
-              <p class="row-desc">A responsive brochure-site template engineered for fast customisation across business verticals.</p>
-              <ul class="tags mono"><li>HTML/CSS/JS</li><li>Responsive</li></ul>
-            </div>
-            <a class="row-link" href="https://calvin-gacheru.github.io/WebsiteBrochure/" target="_blank" rel="noopener">Live site<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="row-link" href="https://github.com/Calvin-Gacheru/ETL-Pipeline" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </li>
 
         </ul>
