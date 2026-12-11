@@ -1,0 +1,130 @@
+% Shared look for Calvin_Gacheru_CV.tex and Calvin_Gacheru_Resume.tex.
+% Single column and real text throughout, so applicant tracking systems still parse it.
+% Needs: XeLaTeX, the Inter font family (rsms-inter-fonts), TikZ.
+
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+
+\setmainfont{Inter}[
+  Path           = /usr/share/fonts/rsms-inter-fonts/,
+  Extension      = .ttf,
+  UprightFont    = *-Regular,
+  BoldFont       = *-SemiBold,
+  ItalicFont     = *-Italic,
+  BoldItalicFont = *-SemiBoldItalic,
+  FontFace       = {m}{n}{*-Regular},
+  FontFace       = {sb}{n}{*-SemiBold},
+  Numbers        = {Lining, Tabular},
+  LetterSpace    = -1.2,
+]
+\newfontfamily\displayfont{InterDisplay}[
+  Path        = /usr/share/fonts/rsms-inter-fonts/,
+  Extension   = .ttf,
+  UprightFont = *-SemiBold,
+  BoldFont    = *-Bold,
+]
+\newfontfamily\mediumfont{Inter}[
+  Path        = /usr/share/fonts/rsms-inter-fonts/,
+  Extension   = .ttf,
+  UprightFont = *-Medium,
+  ItalicFont  = *-MediumItalic,
+]
+
+% ── Palette ──────────────────────────────────────────────────────
+\definecolor{navy}{HTML}{13203A}
+\definecolor{ink}{HTML}{1C2230}
+\definecolor{muted}{HTML}{5E6778}
+\definecolor{accent}{HTML}{B07A1E}   % deep amber: readable on white, prints well
+\definecolor{amber}{HTML}{E0A93B}    % brighter amber for the dark header band
+\definecolor{headsub}{HTML}{B9C2D3}  % secondary text on the band
+\definecolor{rule}{HTML}{D5DAE1}
+\color{ink}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\frenchspacing
+\XeTeXgenerateactualtext=1
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\emergencystretch=3em
+\raggedright
+
+% ── Section headings: amber tick, uppercase label, hairline to the margin ──
+\newcommand{\sectionlabel}[1]{%
+  {\color{accent}\rule[0.5pt]{9pt}{2.2pt}}\hspace{6pt}%
+  \MakeUppercase{#1}\hspace{8pt}{\color{rule}\leaders\hrule height 0.55pt depth 0pt\hfill\kern0pt}}
+\titleformat{\section}
+  {\color{navy}\fontsize{9.6}{11.5}\selectfont\bfseries\addfontfeatures{LetterSpace=10}}
+  {}{0pt}{\sectionlabel}
+\providecommand{\sectionskip}{9pt}
+\titlespacing*{\section}{0pt}{\sectionskip}{5pt}
+
+\setlist[itemize]{leftmargin=11pt, itemsep=1.4pt, topsep=2pt, parsep=0pt,
+  label={\color{accent}\raisebox{0.6pt}{\scalebox{0.8}{\textbullet}}}}
+
+% ── Small building blocks ──────────────────────────────────────────
+\newcommand{\sep}{\hspace{0.5em}{\color{accent}\textbullet}\hspace{0.5em}}
+\newcommand{\meta}[1]{{\color{muted}#1}}
+\newcommand{\linkout}[2]{\href{#1}{\color{accent}\mediumfont #2\,↗}}
+
+% \skill{Label}{Items}: label in a fixed column, items wrap under themselves
+\newlength{\skillcol}\setlength{\skillcol}{30mm}
+\newcommand{\skill}[2]{%
+  \par\hangindent=\skillcol\hangafter=1
+  \makebox[\skillcol][l]{\color{navy}\bfseries #1}#2\par\vspace{2.2pt}}
+
+% \entry{Title}{Date}{Subtitle}
+\newcommand{\entry}[3]{%
+  {\fontsize{10.2}{12.4}\selectfont\bfseries\color{navy}#1}\hfill{\small\meta{#2}}\par
+  {\small\color{muted}\itshape #3}\par
+}
+
+% \project{Name}{Link text}{URL}{Year}{Stack}
+\newcommand{\project}[5]{%
+  {\fontsize{10.2}{12.4}\selectfont\bfseries\color{navy}#1}\hfill{\small\meta{#4}}\par
+  {\small\color{muted}#5\hspace{0.7em}\linkout{#3}{#2}}\par
+}
+
+% ── Header band ────────────────────────────────────────────────────
+% \cvheader{Role line}{Contact line}
+\newsavebox{\hdrbox}
+\newlength{\hdrpad}\setlength{\hdrpad}{7mm}
+\newcommand{\cvheader}[2]{%
+  \sbox{\hdrbox}{\parbox[b]{\textwidth}{\raggedright
+    {\displayfont\fontsize{25}{29}\selectfont\color{white}Calvin Gacheru Mwangi}\par
+    \vspace{3pt}
+    {\mediumfont\fontsize{11}{13.5}\selectfont\color{amber}#1}\par
+    \vspace{5pt}
+    {\fontsize{8.3}{10.5}\selectfont\color{headsub}#2}}}%
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[navy] (current page.north west) rectangle
+      ([yshift=-\dimexpr\ht\hdrbox+\dp\hdrbox+2\hdrpad\relax]current page.north east);
+    \fill[amber] ([yshift=-\dimexpr\ht\hdrbox+\dp\hdrbox+2\hdrpad\relax]current page.north west) rectangle
+      ([yshift=-\dimexpr\ht\hdrbox+\dp\hdrbox+2\hdrpad+1.1mm\relax]current page.north east);
+    \node[anchor=north west, inner sep=0pt] at ([xshift=\oddsidemargin+1in+\hoffset, yshift=-\hdrpad]current page.north west) {\usebox{\hdrbox}};
+  \end{tikzpicture}%
+  \vspace*{\dimexpr\ht\hdrbox+\dp\hdrbox+2\hdrpad+1.1mm-\topmargin-1in-\voffset-\headheight-\headsep-1.5mm\relax}%
+}
+\newcommand{\hsep}{\hspace{0.55em}{\color{amber}·}\hspace{0.55em}}
+\newcommand{\contactline}{%
+  Nairobi, Kenya\hsep
+  \href{mailto:calvin.g.mwangi@gmail.com}{calvin.g.mwangi@gmail.com}\hsep
+  \href{https://calvin-gacheru.github.io/MyPortfolio/}{calvin-gacheru.github.io/MyPortfolio}\hsep
+  \href{https://ke.linkedin.com/in/calvin-gacheru-057672281}{LinkedIn}\hsep
+  \href{https://github.com/Calvin-Gacheru}{github.com/Calvin-Gacheru}}
+
+% ── Footer ─────────────────────────────────────────────────────────
+\fancypagestyle{cvfooter}{%
+  \fancyhf{}\renewcommand{\headrulewidth}{0pt}%
+  \fancyfoot[L]{\fontsize{7.8}{9}\selectfont\color{muted}Calvin Gacheru Mwangi\hspace{0.5em}·\hspace{0.5em}\doclabel}%
+  \fancyfoot[R]{\fontsize{7.8}{9}\selectfont\color{muted}\thepage}}
+\fancypagestyle{plainfooter}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}}
+
+\AtBeginDocument{\fontsize{\bodysize}{\bodylead}\selectfont}
+\providecommand{\bodysize}{9.6}\providecommand{\bodylead}{12.2}

@@ -1,32 +1,14 @@
 % Calvin Gacheru Mwangi — Résumé (one-page version of Calvin_Gacheru_CV.tex)
-% Build (from repo root): xelatex -output-directory=. cv/Calvin_Gacheru_Resume.tex
-% Single-column, text-based layout so applicant tracking systems parse it cleanly.
+% Build (from repo root): xelatex -output-directory=. cv/Calvin_Gacheru_Resume.tex   (run twice: the header band needs a second pass)
+% Single-column, text-based layout so applicant tracking systems parse it cleanly. Shared look: cv/cvstyle.tex
 
 \documentclass[10pt,a4paper]{article}
-
-\usepackage[a4paper,top=11mm,bottom=10mm,left=14mm,right=14mm]{geometry}
-\usepackage{fontspec}
-\usepackage{xcolor}
-\usepackage{titlesec}
-\usepackage{enumitem}
-\usepackage{tabularx}
-\usepackage[hidelinks]{hyperref}
-
-\setmainfont{SourceSans3}[
-  Path           = /usr/share/fonts/adobe-source-sans-pro-fonts/,
-  Extension      = .otf,
-  UprightFont    = *-Regular,
-  BoldFont       = *-Semibold,
-  ItalicFont     = *-It,
-  BoldItalicFont = *-SemiboldIt,
-  FontFace       = {sb}{n}{*-Bold},
-]
-
-\definecolor{ink}{HTML}{1A1D21}
-\definecolor{muted}{HTML}{5B6470}
-\definecolor{accent}{HTML}{0F5E9C}
-\definecolor{rule}{HTML}{C9D1DA}
-\color{ink}
+\usepackage[a4paper,top=10mm,bottom=8mm,left=14mm,right=14mm]{geometry}
+\newcommand{\sectionskip}{7pt}
+\newcommand{\doclabel}{Résumé}
+\newcommand{\bodysize}{9.3}\newcommand{\bodylead}{11.6}
+\input{cv/cvstyle.tex}
+\setlength{\skillcol}{26mm}
 
 \hypersetup{
   pdftitle    = {Calvin Gacheru Mwangi — Résumé},
@@ -35,65 +17,16 @@
   pdfkeywords = {Data Scientist, AI Engineer, Machine Learning, NLP, Forecasting, Statistics, LangGraph, RAG, MLOps, Python, Nairobi},
 }
 
-\pagestyle{empty}
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{0pt}
-\linespread{1.0}
-\frenchspacing
-\XeTeXgenerateactualtext=1
-\hyphenpenalty=6000
-\exhyphenpenalty=6000
-\emergencystretch=1.5em
-
-% Section headings: small caps label with a hairline rule
-\titleformat{\section}
-  {\color{accent}\fontsize{10.5}{12}\selectfont\bfseries\addfontfeatures{LetterSpace=8}}
-  {}{0pt}{\MakeUppercase}
-  [{\vspace{2pt}\color{rule}\titlerule[0.6pt]}]
-\titlespacing*{\section}{0pt}{7pt}{4pt}
-
-\setlist[itemize]{leftmargin=11pt, itemsep=1pt, topsep=1.5pt, parsep=0pt, label={\color{muted}\textbullet}}
-
-\newcommand{\sep}{\hspace{0.45em}{\color{rule}|}\hspace{0.45em}}
-\newcommand{\meta}[1]{{\color{muted}#1}}
-% \skill{Label}{Items} — run-in label, not a table or aligned column, so ATS text extraction keeps label and items together
-\newcommand{\skill}[2]{{\textbf{#1:}\hspace{0.4em}#2\par}\vspace{2pt}}
-
-% \entry{Title}{Right-aligned date}{Subtitle line}
-\newcommand{\entry}[3]{%
-  \begin{tabularx}{\linewidth}{@{}X r@{}}
-    {\fontsize{10.5}{12.5}\selectfont\bfseries #1} & \meta{#2} \\
-  \end{tabularx}\\[-1pt]
-  {\color{muted}\itshape #3}\par
-}
-
-% \project{Name}{Link text}{URL}{Year}{Stack}
-\newcommand{\project}[5]{%
-  \begin{tabularx}{\linewidth}{@{}X r@{}}
-    {\fontsize{10.5}{12.5}\selectfont\bfseries #1}\hspace{0.5em}\href{#3}{\color{accent}\small #2} & \meta{#4} \\
-  \end{tabularx}\\[-1pt]
-  {\color{muted}\small #5}\par
-}
+\pagestyle{plainfooter}
 
 \begin{document}
 
-% ───────────────────────────── Header ─────────────────────────────
-{\fontsize{22}{26}\selectfont\fontseries{sb}\selectfont Calvin Gacheru Mwangi}\par
-\vspace{2pt}
-{\fontsize{11.5}{13.5}\selectfont\color{accent} Data Scientist \& AI Engineer\,—\,machine learning, NLP, forecasting and LLM agents}\par
-\vspace{4pt}
-{\small\color{muted}
-Nairobi, Kenya\sep
-\href{mailto:calvin.g.mwangi@gmail.com}{calvin.g.mwangi@gmail.com}\sep
-\href{https://calvin-gacheru.github.io/MyPortfolio/}{calvin-gacheru.github.io/MyPortfolio}\sep
-\href{https://ke.linkedin.com/in/calvin-gacheru-057672281}{LinkedIn}\sep
-\href{https://github.com/Calvin-Gacheru}{github.com/Calvin-Gacheru}
-}\par
+\cvheader{Data Scientist \& AI Engineer\,—\,machine learning, NLP, forecasting and LLM agents}{\contactline}
 
 % ───────────────────────────── Summary ─────────────────────────────
 \section{Summary}
-Final-year BSc Data Science \& Analytics student at USIU-Africa who turns real-world data, much of it African, into decisions and deployed models.
-I frame the business question, validate the data, evaluate honestly (calibration, backtests, out-of-time tests) and ship models as tested, monitored \textbf{FastAPI} services in \textbf{Docker}.
+Final-year BSc Data Science \& Analytics student at USIU-Africa turning real-world, often African, data into decisions and deployed models.
+I frame the question, validate the data, evaluate honestly (calibration, backtests, out-of-time tests) and ship tested, monitored \textbf{FastAPI} services in \textbf{Docker}.
 Seeking graduate or junior roles in data science, machine learning or AI engineering.
 
 % ───────────────────────────── Skills ─────────────────────────────
@@ -101,7 +34,7 @@ Seeking graduate or junior roles in data science, machine learning or AI enginee
 \skill{Languages}{Python (advanced), SQL, R, Bash\sep spoken: English, Swahili (both native)}
 \skill{ML \& Statistics}{scikit-learn, LightGBM, XGBoost, PyTorch, statsmodels, logistic regression and marginal effects, calibration, time-series forecasting and backtesting, NLP, information retrieval (BM25), SHAP}
 \skill{AI Engineering}{LangGraph, LangChain, RAG, tool calling, pgvector, Qdrant, Groq, DeepSeek, Ollama}
-\skill{MLOps}{FastAPI, Docker, GitHub Actions CI, DVC, pandera data validation, pytest, Prometheus, PSI drift monitoring}
+\skill{MLOps}{FastAPI, Docker, GitHub Actions CI, DVC, pandera, pytest, Prometheus, PSI drift monitoring}
 \skill{Data \& BI}{pandas, NumPy, PostgreSQL, ETL, Plotly, Power BI, Streamlit}
 
 % ───────────────────────────── Projects ─────────────────────────────
@@ -119,7 +52,7 @@ Seeking graduate or junior roles in data science, machine learning or AI enginee
   {Python · statsmodels · LightGBM · FastAPI · pandera}
 \begin{itemize}
   \item Measured who is banked in four countries (\textbf{23,524 adults}) with fixed-effects logistic regression; showed half the 8.3-point gender gap is explained by education and work.
-  \item Built a calibrated account-ownership model (\textbf{ROC-AUC 0.867}) that sizes a “near-banked” segment: 22\% of Kenya's unbanked adults.
+  \item Built a calibrated ownership model (\textbf{ROC-AUC 0.867}) sizing a “near-banked” segment: 22\% of Kenya's unbanked.
 \end{itemize}
 
 \vspace{1pt}
@@ -140,7 +73,7 @@ Seeking graduate or junior roles in data science, machine learning or AI enginee
 \project{Africa Energy \& CO\textsubscript{2} Forecast to 2030}{GitHub}{https://github.com/Calvin-Gacheru/africa-energy-forecast}{2026}
   {Python · statsmodels · LightGBM · Plotly · GitHub Actions}
 \begin{itemize}
-  \item Compared five forecasting methods on \textbf{41,310 backtested forecasts} for all 54 African countries; simple drift and ensemble methods beat a global LightGBM. Pipeline re-runs weekly and republishes a dashboard only if quality gates pass.
+  \item Compared five forecasting methods on \textbf{41,310 backtested forecasts} for all 54 African countries; simple drift and ensemble methods beat a global LightGBM. The pipeline re-runs weekly behind quality gates.
 \end{itemize}
 
 \vspace{1pt}
@@ -152,23 +85,22 @@ Seeking graduate or junior roles in data science, machine learning or AI enginee
 
 \begin{itemize}
   \item \raggedright\textbf{Also:} MPALA cattle re-identification (PyTorch, YOLO; \textbf{90.4\% rank-1} on unseen cows)\sep MamaGuard maternal-risk scoring (XGBoost, SHAP)\sep
-  LexiAssist (Grad-CAM, writer-aware CV)\sep RAG support assistant (LangChain, pgvector)\sep
-  \href{https://calvin-gacheru.github.io/MyPortfolio/projects.html}{\color{accent}all 24 projects}
+  LexiAssist (Grad-CAM, writer-aware CV)\sep RAG support assistant\sep
+  \linkout{https://calvin-gacheru.github.io/MyPortfolio/projects.html}{all 24 projects}
 \end{itemize}
 
 % ───────────────────────────── Experience ─────────────────────────────
 \section{Experience}
 \entry{Data Science Intern — Prodigy InfoTech}{Sep 2025}{Remote\,·\,completed with outstanding remarks}
 \begin{itemize}
-  \item Delivered four end-to-end projects (EDA, predictive modelling, churn, NLP sentiment) as reproducible, documented repos.
+  \item Delivered four end-to-end projects (EDA, prediction, churn, NLP sentiment) as reproducible repositories.
 \end{itemize}
 
 % ───────────────────────────── Education ─────────────────────────────
 \section{Education \& Certifications}
 \begin{tabularx}{\linewidth}{@{}X r@{}}
 \textbf{BSc Data Science \& Analytics} — USIU-Africa, Nairobi \meta{(final year)} & \meta{Expected 2027} \\[1pt]
-\textbf{Build AI Agents using LangGraph} — Simplilearn & \meta{Apr 2026} \\[1pt]
-\textbf{Data Science Internship, Certificate of Completion} — Prodigy InfoTech & \meta{Oct 2025} \\
+\textbf{Certifications:} Build AI Agents using LangGraph, Simplilearn \meta{(Apr 2026)}\sep Data Science Internship, Prodigy InfoTech \meta{(Oct 2025)} & \\
 \end{tabularx}\par
 
 \end{document}

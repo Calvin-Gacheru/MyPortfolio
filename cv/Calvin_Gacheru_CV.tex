@@ -1,32 +1,14 @@
 % Calvin Gacheru Mwangi — CV
-% Build (from repo root): xelatex -output-directory=. cv/Calvin_Gacheru_CV.tex
-% Single-column, text-based layout so applicant tracking systems parse it cleanly.
+% Build (from repo root): xelatex -output-directory=. cv/Calvin_Gacheru_CV.tex   (run twice: the header band needs a second pass)
+% Single-column, text-based layout so applicant tracking systems parse it cleanly. Shared look: cv/cvstyle.tex
 
 \documentclass[10pt,a4paper]{article}
-
-\usepackage[a4paper,top=12mm,bottom=12mm,left=16mm,right=16mm]{geometry}
-\usepackage{fontspec}
-\usepackage{xcolor}
-\usepackage{titlesec}
-\usepackage{enumitem}
-\usepackage{tabularx}
-\usepackage[hidelinks]{hyperref}
-
-\setmainfont{SourceSans3}[
-  Path           = /usr/share/fonts/adobe-source-sans-pro-fonts/,
-  Extension      = .otf,
-  UprightFont    = *-Regular,
-  BoldFont       = *-Semibold,
-  ItalicFont     = *-It,
-  BoldItalicFont = *-SemiboldIt,
-  FontFace       = {sb}{n}{*-Bold},
-]
-
-\definecolor{ink}{HTML}{1A1D21}
-\definecolor{muted}{HTML}{5B6470}
-\definecolor{accent}{HTML}{0F5E9C}
-\definecolor{rule}{HTML}{C9D1DA}
-\color{ink}
+\usepackage[a4paper,top=12mm,bottom=14mm,left=16mm,right=16mm,footskip=7mm]{geometry}
+\newcommand{\sectionskip}{9pt}
+\newcommand{\doclabel}{Curriculum Vitae}
+\newcommand{\bodysize}{9.6}\newcommand{\bodylead}{12.4}
+\input{cv/cvstyle.tex}
+\setlength{\skillcol}{32mm}
 
 \hypersetup{
   pdftitle    = {Calvin Gacheru Mwangi — CV},
@@ -35,60 +17,11 @@
   pdfkeywords = {Data Scientist, AI Engineer, Machine Learning, NLP, Forecasting, Statistics, LangGraph, RAG, MLOps, Python, Nairobi},
 }
 
-\pagestyle{empty}
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{0pt}
-\linespread{1.03}
-\frenchspacing
-\XeTeXgenerateactualtext=1
-\hyphenpenalty=6000
-\exhyphenpenalty=6000
-\emergencystretch=1.5em
-
-% Section headings: small caps label with a hairline rule
-\titleformat{\section}
-  {\color{accent}\fontsize{10.5}{12}\selectfont\bfseries\addfontfeatures{LetterSpace=8}}
-  {}{0pt}{\MakeUppercase}
-  [{\vspace{2pt}\color{rule}\titlerule[0.6pt]}]
-\titlespacing*{\section}{0pt}{9pt}{5pt}
-
-\setlist[itemize]{leftmargin=11pt, itemsep=1.6pt, topsep=2.5pt, parsep=0pt, label={\color{muted}\textbullet}}
-
-\newcommand{\sep}{\hspace{0.45em}{\color{rule}|}\hspace{0.45em}}
-\newcommand{\meta}[1]{{\color{muted}#1}}
-% \skill{Label}{Items} — run-in label, not a table or aligned column, so ATS text extraction keeps label and items together
-\newcommand{\skill}[2]{{\textbf{#1:}\hspace{0.4em}#2\par}\vspace{2pt}}
-
-% \entry{Title}{Right-aligned date}{Subtitle line}
-\newcommand{\entry}[3]{%
-  \begin{tabularx}{\linewidth}{@{}X r@{}}
-    {\fontsize{10.5}{12.5}\selectfont\bfseries #1} & \meta{#2} \\
-  \end{tabularx}\\[-1pt]
-  {\color{muted}\itshape #3}\par
-}
-
-% \project{Name}{Link text}{URL}{Year}{Stack}
-\newcommand{\project}[5]{%
-  \begin{tabularx}{\linewidth}{@{}X r@{}}
-    {\fontsize{10.5}{12.5}\selectfont\bfseries #1}\hspace{0.5em}\href{#3}{\color{accent}\small #2} & \meta{#4} \\
-  \end{tabularx}\\[-1pt]
-  {\color{muted}\small #5}\par
-}
+\pagestyle{cvfooter}
 
 \begin{document}
 
-% ───────────────────────────── Header ─────────────────────────────
-{\fontsize{22}{26}\selectfont\fontseries{sb}\selectfont Calvin Gacheru Mwangi}\par
-\vspace{2pt}
-{\fontsize{11.5}{13.5}\selectfont\color{accent} Data Scientist \& AI Engineer\,—\,machine learning, NLP, forecasting and LLM agents}\par
-\vspace{4pt}
-{\small\color{muted}
-Nairobi, Kenya\sep
-\href{mailto:calvin.g.mwangi@gmail.com}{calvin.g.mwangi@gmail.com}\sep
-\href{https://calvin-gacheru.github.io/MyPortfolio/}{calvin-gacheru.github.io/MyPortfolio}\sep
-\href{https://ke.linkedin.com/in/calvin-gacheru-057672281}{LinkedIn}\sep
-\href{https://github.com/Calvin-Gacheru}{github.com/Calvin-Gacheru}
-}\par
+\cvheader{Data Scientist \& AI Engineer\,—\,machine learning, NLP, forecasting and LLM agents}{\contactline}
 
 % ───────────────────────────── Profile ─────────────────────────────
 \section{Profile}
@@ -178,7 +111,7 @@ I am looking for graduate and junior roles in data science, machine learning and
   \item \textbf{MySaidi — AI productivity assistant} (LangGraph, Groq, PostgreSQL): agent that turns conversation into tool calls on tasks, calendar and habits; PWA with JWT auth.
   \item \textbf{Stroke prediction with Bayesian networks} (pgmpy): causal DAG with exact inference by variable elimination, structure validated with BIC/BDeu.
 \end{itemize}
-{\small\color{muted}All 24 projects: \href{https://calvin-gacheru.github.io/MyPortfolio/projects.html}{\color{accent}calvin-gacheru.github.io/MyPortfolio/projects.html}}\par
+{\small\color{muted}All 24 projects:\hspace{0.4em}\linkout{https://calvin-gacheru.github.io/MyPortfolio/projects.html}{calvin-gacheru.github.io/MyPortfolio/projects.html}}\par
 
 % ───────────────────────────── Experience ─────────────────────────────
 \section{Experience}
