@@ -127,9 +127,7 @@
       var theme = 'light';
       try {
         var saved = localStorage.getItem('portfolio-theme');
-        theme = saved === 'light' || saved === 'dark'
-          ? saved
-          : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        if (saved === 'dark') theme = 'dark';
       } catch (e) { /* storage blocked: keep light */ }
       document.documentElement.dataset.theme = theme;
     })();

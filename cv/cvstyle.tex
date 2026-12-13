@@ -23,12 +23,12 @@
   Numbers        = {Lining, Tabular},
   LetterSpace    = -1.2,
 ]
-\newfontfamily\displayfont{InterDisplay}[
-  Path        = /usr/share/fonts/rsms-inter-fonts/,
-  Extension   = .ttf,
-  UprightFont = *-SemiBold,
-  BoldFont    = *-Bold,
-]
+% Headings: Funnel Display (SIL OFL). XeTeX cannot select weights inside the variable font,
+% so it uses Google Fonts' static weights: ~/.local/share/fonts/FunnelDisplay-{Medium,SemiBold,Bold}.ttf
+% (from fonts.googleapis.com/css2?family=Funnel+Display:wght@500|600|700).
+\newfontfamily\displayfont{FunnelDisplay-Bold.ttf}[Path=\string~/.local/share/fonts/]
+\newfontfamily\headfont{FunnelDisplay-SemiBold.ttf}[Path=\string~/.local/share/fonts/]
+\newfontfamily\rolefont{FunnelDisplay-Medium.ttf}[Path=\string~/.local/share/fonts/]
 \newfontfamily\mediumfont{Inter}[
   Path        = /usr/share/fonts/rsms-inter-fonts/,
   Extension   = .ttf,
@@ -60,7 +60,7 @@
   {\color{accent}\rule[0.5pt]{9pt}{2.2pt}}\hspace{6pt}%
   \MakeUppercase{#1}\hspace{8pt}{\color{rule}\leaders\hrule height 0.55pt depth 0pt\hfill\kern0pt}}
 \titleformat{\section}
-  {\color{navy}\fontsize{9.6}{11.5}\selectfont\bfseries\addfontfeatures{LetterSpace=10}}
+  {\color{navy}\fontsize{9.8}{11.5}\selectfont\headfont\addfontfeatures{LetterSpace=8}}
   {}{0pt}{\sectionlabel}
 \providecommand{\sectionskip}{9pt}
 \titlespacing*{\section}{0pt}{\sectionskip}{5pt}
@@ -81,13 +81,13 @@
 
 % \entry{Title}{Date}{Subtitle}
 \newcommand{\entry}[3]{%
-  {\fontsize{10.2}{12.4}\selectfont\bfseries\color{navy}#1}\hfill{\small\meta{#2}}\par
+  {\fontsize{10.6}{12.6}\selectfont\headfont\color{navy}#1}\hfill{\small\meta{#2}}\par
   {\small\color{muted}\itshape #3}\par
 }
 
 % \project{Name}{Link text}{URL}{Year}{Stack}
 \newcommand{\project}[5]{%
-  {\fontsize{10.2}{12.4}\selectfont\bfseries\color{navy}#1}\hfill{\small\meta{#4}}\par
+  {\fontsize{10.6}{12.6}\selectfont\headfont\color{navy}#1}\hfill{\small\meta{#4}}\par
   {\small\color{muted}#5\hspace{0.7em}\linkout{#3}{#2}}\par
 }
 
@@ -97,9 +97,9 @@
 \newlength{\hdrpad}\setlength{\hdrpad}{7mm}
 \newcommand{\cvheader}[2]{%
   \sbox{\hdrbox}{\parbox[b]{\textwidth}{\raggedright
-    {\displayfont\fontsize{25}{29}\selectfont\color{white}Calvin Gacheru Mwangi}\par
+    {\displayfont\fontsize{26}{30}\selectfont\color{white}Calvin Gacheru Mwangi}\par
     \vspace{3pt}
-    {\mediumfont\fontsize{11}{13.5}\selectfont\color{amber}#1}\par
+    {\rolefont\fontsize{11.5}{14}\selectfont\color{amber}#1}\par
     \vspace{5pt}
     {\fontsize{8.3}{10.5}\selectfont\color{headsub}#2}}}%
   \begin{tikzpicture}[remember picture,overlay]

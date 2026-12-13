@@ -39,7 +39,7 @@ python3 -m http.server 8000
 
 ## Rebuild the CV and résumé
 
-Requires XeLaTeX, TikZ and the Inter font (shared styling lives in `cv/cvstyle.tex`). From the repo root:
+Requires XeLaTeX, TikZ, the Inter font, and Funnel Display's static weights (`FunnelDisplay-Medium.ttf`, `-SemiBold.ttf`, `-Bold.ttf` from Google Fonts) in `~/.local/share/fonts/` (shared styling lives in `cv/cvstyle.tex`). From the repo root:
 
 ```bash
 xelatex -output-directory=. cv/Calvin_Gacheru_CV.tex

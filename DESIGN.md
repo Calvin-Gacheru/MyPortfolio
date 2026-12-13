@@ -20,7 +20,7 @@ Minimal, light-first portfolio with frosted glass on the surfaces that float ove
 | `--btn-bg` / `--btn-ink` | #13203A / #FFF | #E7B455 / #13203A | Primary buttons, active filter |
 | `--glass` | white 60% | navy 55% | Glass fill (blur 18px, saturate 1.5) |
 
-Light is the default (daytime desk scene); dark follows the system preference or the toggle, stored in `localStorage` under `portfolio-theme`.
+Light is always the default (daytime desk scene), whatever the visitor's system setting; dark appears only when chosen with the toggle, stored in `localStorage` under `portfolio-theme`.
 
 ## Type
 Funnel Display (500–800) for headings, the name, the role line and the nav logo; Funnel Sans (400–700) for body and UI, both from Google Fonts. Name 44–72px / 750; page titles 36–52px; section titles 26–32px / 650; card titles 20px; body 16px; meta 13–15px. Tracking tightens with size (−0.03em at the top). Tabular numerals available via `.num`.

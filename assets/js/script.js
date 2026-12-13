@@ -3,19 +3,12 @@
 
 'use strict';
 
-/* Theme: saved choice, else system preference (set early in <head>) */
+/* Theme: light by default; dark only when the visitor chooses it (set early in <head>) */
 (function initTheme() {
   const root = document.documentElement;
   const toggle = document.getElementById('theme-toggle');
   const metaTheme = document.querySelector('meta[name="theme-color"]');
   const key = 'portfolio-theme';
-  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)');
-
-  const saved = () => {
-    try { const v = localStorage.getItem(key); return v === 'light' || v === 'dark' ? v : null; }
-    catch { return null; }
-  };
-
   function apply(theme, persist) {
     root.dataset.theme = theme;
     metaTheme?.setAttribute('content', theme === 'dark' ? '#0B1220' : '#F3F5F8');
@@ -29,7 +22,6 @@
 
   apply(root.dataset.theme === 'dark' ? 'dark' : 'light', false);
   toggle?.addEventListener('click', () => apply(root.dataset.theme === 'dark' ? 'light' : 'dark', true));
-  prefersDark.addEventListener?.('change', (e) => { if (!saved()) apply(e.matches ? 'dark' : 'light', false); });
 })();
 
 /* Mobile menu */
