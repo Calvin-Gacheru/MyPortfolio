@@ -1,106 +1,107 @@
 % Calvin Gacheru Mwangi — Résumé (one-page version of Calvin_Gacheru_CV.tex)
 % Build (from repo root): xelatex -output-directory=. cv/Calvin_Gacheru_Resume.tex   (run twice: the header band needs a second pass)
 % Single-column, text-based layout so applicant tracking systems parse it cleanly. Shared look: cv/cvstyle.tex
+% Structure follows student résumé guidance (Harvard OCS, UT Dallas): education and skills near the top,
+% one page, bullets that open with an action verb and end in a measured result.
 
 \documentclass[10pt,a4paper]{article}
-\usepackage[a4paper,top=10mm,bottom=8mm,left=14mm,right=14mm]{geometry}
-\newcommand{\sectionskip}{7pt}
+\usepackage[a4paper,top=10mm,bottom=9mm,left=14mm,right=14mm]{geometry}
+\newcommand{\sectionskip}{6.5pt}
 \newcommand{\doclabel}{Résumé}
-\newcommand{\bodysize}{9.3}\newcommand{\bodylead}{11.6}
+\newcommand{\bodysize}{10}\newcommand{\bodylead}{12.3}
 \input{cv/cvstyle.tex}
-\setlength{\skillcol}{26mm}
+\setlength{\skillcol}{31mm}
+\setlist[itemize]{leftmargin=11pt, itemsep=0.8pt, topsep=1.5pt, parsep=0pt,
+  label={\color{accent}\raisebox{0.6pt}{\scalebox{0.8}{\textbullet}}}}
 
 \hypersetup{
   pdftitle    = {Calvin Gacheru Mwangi — Résumé},
   pdfauthor   = {Calvin Gacheru Mwangi},
-  pdfsubject  = {Résumé — Data Scientist and AI Engineer},
-  pdfkeywords = {Data Scientist, AI Engineer, Machine Learning, NLP, Forecasting, Statistics, LangGraph, RAG, MLOps, Python, Nairobi},
+  pdfsubject  = {Résumé — Data Scientist and Analyst},
+  pdfkeywords = {Data Scientist, Data Analyst, SQL, Python, dbt, A/B Testing, Experimentation, Statistics, Forecasting, Machine Learning, Power BI, LLM, RAG, Nairobi},
 }
 
 \pagestyle{plainfooter}
 
 \begin{document}
 
-\cvheader{Data Scientist \& AI Engineer\,—\,machine learning, NLP, forecasting and LLM agents}{\contactline}
+\cvheader{Data Scientist \& Analyst\,—\,statistics, experimentation, forecasting and machine learning}{\contactline}
 
 % ───────────────────────────── Summary ─────────────────────────────
 \section{Summary}
-Final-year BSc Data Science \& Analytics student at USIU-Africa turning real-world, often African, data into decisions and deployed models.
-I frame the question, validate the data, evaluate honestly (calibration, backtests, out-of-time tests) and ship tested, monitored \textbf{FastAPI} services in \textbf{Docker}.
-Seeking graduate or junior roles in data science, machine learning or AI engineering.
+Final-year Data Science \& Analytics student who turns messy, real-world data into decisions: who to target, whether to ship and where the numbers are heading.
+Strong in \textbf{SQL}, \textbf{Python} and applied statistics; also builds LLM agents and RAG systems. Seeking graduate or junior roles in data science and analytics.
+
+% ───────────────────────────── Education ─────────────────────────────
+\section{Education \& Certifications}
+\textbf{BSc Data Science \& Analytics} — United States International University – Africa, Nairobi\hfill\meta{Expected 2027}\par\vspace{1.5pt}
+\textbf{Certifications:} Build AI Agents using LangGraph, Simplilearn\sep Data Science Internship, Prodigy InfoTech\par
 
 % ───────────────────────────── Skills ─────────────────────────────
 \section{Skills}
-\skill{Languages}{Python (advanced), SQL, R, Bash\sep spoken: English, Swahili (both native)}
-\skill{ML \& Statistics}{scikit-learn, LightGBM, XGBoost, PyTorch, statsmodels, logistic regression and marginal effects, calibration, time-series forecasting and backtesting, NLP, information retrieval (BM25), SHAP}
-\skill{AI Engineering}{LangGraph, LangChain, RAG, tool calling, pgvector, Qdrant, Groq, DeepSeek, Ollama}
-\skill{MLOps}{FastAPI, Docker, GitHub Actions CI, DVC, pandera, pytest, Prometheus, PSI drift monitoring}
-\skill{Data \& BI}{pandas, NumPy, PostgreSQL, ETL, Plotly, Power BI, Streamlit}
+\skill{Languages}{Python, SQL, R, Bash}
+\skill{Statistics}{A/B testing (power, SRM, CUPED, sequential tests), regression, forecasting, backtesting}
+\skill{Analytics \& BI}{dbt, DuckDB, PostgreSQL, pandas, star-schema modelling, Power BI, Plotly}
+\skill{Machine learning}{scikit-learn, LightGBM, XGBoost, PyTorch, NLP, calibration, SHAP}
+\skill{Deployment}{FastAPI, Docker, GitHub Actions, pytest, data validation, drift monitoring}
+\skill{AI engineering}{LangGraph, LangChain, RAG, pgvector, Qdrant}
 
 % ───────────────────────────── Projects ─────────────────────────────
-\section{Projects}
+\section{Data Science \& Analytics Projects}
 
 \project{Bank Marketing Targeting — Who Should a Bank Call?}{GitHub}{https://github.com/Calvin-Gacheru/bank-marketing-targeting}{2026}
-  {Python · LightGBM · scikit-learn · FastAPI · Docker · Prometheus}
+  {Python · LightGBM · scikit-learn · FastAPI · Docker}
 \begin{itemize}
-  \item Built a propensity model on \textbf{41,188 real telemarketing calls}, removing a leaky call-duration feature; ROC-AUC 0.814 and \textbf{4.8× top-decile lift}.
-  \item Turned calibrated probabilities into a profit rule: \textbf{72\% fewer calls, 81\% more profit} than calling everyone. Stress-tested it across the 2008 crisis (AUC 0.81 → 0.61).
+  \item Built a leakage-free propensity model on \textbf{41,188 real sales calls} (ROC-AUC 0.814, \textbf{4.8× top-decile lift}) and turned it into a profit rule: \textbf{72\% fewer calls for 81\% more profit} than calling everyone.
 \end{itemize}
 
-\vspace{1pt}
-\project{Financial Inclusion in East Africa}{GitHub}{https://github.com/Calvin-Gacheru/financial-inclusion-east-africa}{2026}
-  {Python · statsmodels · LightGBM · FastAPI · pandera}
+\vspace{1.5pt}
+\project{A/B Testing \& Experimentation Toolkit}{GitHub}{https://github.com/Calvin-Gacheru/ab-testing-experimentation}{2026}
+  {Python · SciPy · statsmodels · pytest}
 \begin{itemize}
-  \item Measured who is banked in four countries (\textbf{23,524 adults}) with fixed-effects logistic regression; showed half the 8.3-point gender gap is explained by education and work.
-  \item Built a calibrated ownership model (\textbf{ROC-AUC 0.867}) sizing a “near-banked” segment: 22\% of Kenya's unbanked.
+  \item Wrote a tested toolkit (42 unit tests) covering sample size, SRM checks, Holm correction, CUPED and sequential boundaries; analysed two real experiments (\textbf{154k users}) to written ship decisions.
+  \item Advised \textbf{not shipping} a game change (retention −0.82 pp) and \textbf{shipping} an email (+\$0.77/customer); showed daily peeking lifts false positives from 5\% to 22\%.
 \end{itemize}
 
-\vspace{1pt}
-\project{Swahili Sentiment API}{GitHub}{https://github.com/Calvin-Gacheru/swahili-sentiment-api}{2026}
-  {Python · scikit-learn · FastAPI · Docker · Prometheus}
+\vspace{1.5pt}
+\project{E-Commerce Analytics — dbt Star Schema \& KPI Marts}{GitHub}{https://github.com/Calvin-Gacheru/E-Commerce-Analytics}{2026}
+  {SQL · dbt · DuckDB · Python}
 \begin{itemize}
-  \item Built sentiment analysis for Swahili, Sheng and code-mixed tweets: six models under stratified CV, \textbf{twice the baseline macro-F1}, 83\% accuracy on confident predictions. Shipped as a Dockerised FastAPI with PSI drift reports.
+  \item Modelled \textbf{100k marketplace orders} from 9 raw tables into a documented star schema with revenue, cohort and delivery marts, guarded by \textbf{179 data tests}.
+  \item Found only 3\% of customers return, and late deliveries, not freight, drive bad reviews (\textbf{4.3 vs 1.7 stars}).
 \end{itemize}
 
-\vspace{1pt}
-\project{African News Explorer — Classification \& Search}{GitHub}{https://github.com/Calvin-Gacheru/african-news-explorer}{2026}
-  {Python · scikit-learn · BM25 · FastAPI · Docker}
+\vspace{1.5pt}
+\project{Financial Inclusion in East Africa — Who Is Banked, and Why?}{GitHub}{https://github.com/Calvin-Gacheru/financial-inclusion-east-africa}{2026}
+  {Python · statsmodels · LightGBM · FastAPI}
 \begin{itemize}
-  \item Wrote a hybrid search engine from scratch (BM25 + TF-IDF fused with Reciprocal Rank Fusion) for Swahili and English news: \textbf{MRR@10 of 0.80 and 0.86}, beating each retriever alone. Topic classifiers reach macro-F1 0.79 and 0.92.
+  \item Showed with fixed-effects regression on \textbf{23,524 adults} that half the gender gap in banking is explained by education and work; ownership model ROC-AUC \textbf{0.867}.
 \end{itemize}
 
-\vspace{1pt}
+\vspace{1.5pt}
 \project{Africa Energy \& CO\textsubscript{2} Forecast to 2030}{GitHub}{https://github.com/Calvin-Gacheru/africa-energy-forecast}{2026}
-  {Python · statsmodels · LightGBM · Plotly · GitHub Actions}
+  {Python · statsmodels · LightGBM · GitHub Actions}
 \begin{itemize}
-  \item Compared five forecasting methods on \textbf{41,310 backtested forecasts} for all 54 African countries; simple drift and ensemble methods beat a global LightGBM. The pipeline re-runs weekly behind quality gates.
-\end{itemize}
-
-\vspace{1pt}
-\project{MyAnalyst — Autonomous Data Analysis Agent}{GitHub}{https://github.com/Calvin-Gacheru/Automated-Junior-Analyst}{2026}
-  {Python · LangGraph · FastAPI · PostgreSQL/pgvector · Docker · DeepSeek}
-\begin{itemize}
-  \item Built a LangGraph agent that profiles, cleans and forecasts uploaded data, and answers questions by running self-correcting pandas code in a network-isolated Docker sandbox, with answers cited from documents via RAG.
+  \item Compared five methods on \textbf{41,310 backtested forecasts} for 54 countries; simple methods beat ML.
 \end{itemize}
 
 \begin{itemize}
-  \item \raggedright\textbf{Also:} MPALA cattle re-identification (PyTorch, YOLO; \textbf{90.4\% rank-1} on unseen cows)\sep MamaGuard maternal-risk scoring (XGBoost, SHAP)\sep
-  LexiAssist (Grad-CAM, writer-aware CV)\sep RAG support assistant\sep
-  \linkout{https://calvin-gacheru.github.io/MyPortfolio/projects.html}{all 24 projects}
+  \item \raggedright\textbf{Also:} Swahili sentiment API\sep Swahili/English news search engine (MRR@10 0.86)\sep
+  \linkout{https://calvin-gacheru.github.io/MyPortfolio/projects.html}{all 26 projects}
+\end{itemize}
+
+% ───────────────────────────── AI engineering ─────────────────────────────
+\section{AI Engineering}
+\begin{itemize}
+  \item \textbf{MyAnalyst} (LangGraph, pgvector): agent that analyses uploaded data with self-correcting code in a Docker sandbox and cites documents via RAG.
 \end{itemize}
 
 % ───────────────────────────── Experience ─────────────────────────────
 \section{Experience}
-\entry{Data Science Intern — Prodigy InfoTech}{Sep 2025}{Remote\,·\,completed with outstanding remarks}
+{\fontsize{10.2}{12.4}\selectfont\bfseries\color{navy}Data Science Intern — Prodigy InfoTech}{\small\meta{\hspace{0.6em}Remote\,·\,completed with outstanding remarks}}\hfill{\small\meta{Sep 2025}}\par
 \begin{itemize}
-  \item Delivered four end-to-end projects (EDA, prediction, churn, NLP sentiment) as reproducible repositories.
+  \item Delivered four end-to-end projects (exploratory analysis, prediction, churn analytics, NLP sentiment) as reproducible repositories.
 \end{itemize}
 
-% ───────────────────────────── Education ─────────────────────────────
-\section{Education \& Certifications}
-\begin{tabularx}{\linewidth}{@{}X r@{}}
-\textbf{BSc Data Science \& Analytics} — USIU-Africa, Nairobi \meta{(final year)} & \meta{Expected 2027} \\[1pt]
-\textbf{Certifications:} Build AI Agents using LangGraph, Simplilearn \meta{(Apr 2026)}\sep Data Science Internship, Prodigy InfoTech \meta{(Oct 2025)} & \\
-\end{tabularx}\par
 
 \end{document}
