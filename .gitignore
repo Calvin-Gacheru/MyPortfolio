@@ -12,3 +12,6 @@
 # Private: cover letters (template + per-company copies)
 cover-letters/
 .superpowers/
+
+# Design-tool working files (not for publishing)
+.impeccable/

@@ -1,10 +1,10 @@
 # Calvin Gacheru Mwangi — Portfolio
 
-Personal portfolio of a Data Scientist & AI Engineer: **AI systems that ship, not just notebooks.**
+Personal portfolio of a Data Scientist & Analyst: statistics, experimentation, analytics engineering, forecasting and machine learning, with AI engineering (LLM agents, RAG) as a secondary skill.
 
 **Live:** https://calvin-gacheru.github.io/MyPortfolio/
 
-The site is built around a *model card* design language: every featured project is documented with its task, method, result and limits.
+A minimal, light-first design with frosted glass on the surfaces that float over content, in the same navy and amber as the CV. Every featured project states its problem, method, result and limits. Design decisions are recorded in `PRODUCT.md` and `DESIGN.md`.
 
 ## Structure
 
@@ -15,8 +15,8 @@ The site is built around a *model card* design language: every featured project 
 ├── about.html              Profile, skills, training log, certificates
 ├── contact.html            Contact
 ├── assets/
-│   ├── css/style.css       All styles (light/dark themes via CSS variables)
-│   ├── js/script.js        Theme, nav, reveal, filters, dialog, hero canvas
+│   ├── css/style.css       All styles (light and dark via CSS variables)
+│   ├── js/script.js        Theme toggle, mobile menu, project filters, certificate dialog, copy email
 │   ├── img/                Portrait and social-share image
 │   └── certificates/       Certificate PDFs
 ├── cv/                     CV and résumé sources (LaTeX + Markdown)

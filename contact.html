@@ -1,33 +1,33 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Contact — Calvin Gacheru Mwangi</title>
-  <meta name="description" content="Get in touch with Calvin Gacheru Mwangi — open to internships, graduate roles, freelance work and collaborations on data and agentic AI." />
-  <meta name="keywords" content="Data Scientist Nairobi, AI Engineer Kenya, Agentic AI, LangGraph, RAG, Machine Learning Engineer, MLOps" />
+  <meta name="description" content="Contact Calvin Gacheru Mwangi, Data Scientist & Analyst in Nairobi: open to graduate and junior roles, internships and freelance analysis work." />
+  <meta name="keywords" content="Data Scientist Nairobi, Data Analyst Kenya, SQL, dbt, A/B Testing, Statistics, Forecasting, Machine Learning, Power BI" />
   <meta name="author" content="Calvin Gacheru Mwangi" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://calvin-gacheru.github.io/MyPortfolio/contact.html" />
-  <meta name="theme-color" content="#0A0C0F" />
+  <meta name="theme-color" content="#F3F5F8" />
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Calvin Gacheru Mwangi" />
   <meta property="og:locale" content="en_KE" />
   <meta property="og:title" content="Contact — Calvin Gacheru Mwangi" />
-  <meta property="og:description" content="Open to internships, graduate roles, freelance work and collaborations on data and agentic AI." />
+  <meta property="og:description" content="Open to graduate and junior roles in data science and analytics, internships and freelance analysis work." />
   <meta property="og:url" content="https://calvin-gacheru.github.io/MyPortfolio/contact.html" />
   <meta property="og:image" content="https://calvin-gacheru.github.io/MyPortfolio/assets/img/og-image.png" />
   <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Calvin Gacheru Mwangi — Data Scientist by training, AI Engineer by obsession." />
+  <meta property="og:image:alt" content="Calvin Gacheru Mwangi — Calvin Gacheru Mwangi, Data Scientist & Analyst." />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Contact — Calvin Gacheru Mwangi" />
-  <meta name="twitter:description" content="Open to internships, graduate roles, freelance work and collaborations on data and agentic AI." />
+  <meta name="twitter:description" content="Open to graduate and junior roles in data science and analytics, internships and freelance analysis work." />
   <meta name="twitter:image" content="https://calvin-gacheru.github.io/MyPortfolio/assets/img/og-image.png" />
-  <meta name="twitter:image:alt" content="Calvin Gacheru Mwangi — Data Scientist by training, AI Engineer by obsession." />
+  <meta name="twitter:image:alt" content="Calvin Gacheru Mwangi — Calvin Gacheru Mwangi, Data Scientist & Analyst." />
 
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
@@ -43,7 +43,7 @@
         "@id": "https://calvin-gacheru.github.io/MyPortfolio/contact.html#webpage",
         "url": "https://calvin-gacheru.github.io/MyPortfolio/contact.html",
         "name": "Contact — Calvin Gacheru Mwangi",
-        "description": "Get in touch with Calvin Gacheru Mwangi — open to internships, graduate roles, freelance work and collaborations on data and agentic AI.",
+        "description": "Contact Calvin Gacheru Mwangi, Data Scientist & Analyst in Nairobi: open to graduate and junior roles, internships and freelance analysis work.",
         "isPartOf": {
           "@id": "https://calvin-gacheru.github.io/MyPortfolio/#website"
         },
@@ -73,34 +73,30 @@
   }
   </script>
 
-  <!-- Apply saved / system theme before first paint to avoid a flash -->
   <script>
     (function () {
+      var theme = 'light';
       try {
         var saved = localStorage.getItem('portfolio-theme');
-        var theme = saved === 'light' || saved === 'dark'
+        theme = saved === 'light' || saved === 'dark'
           ? saved
-          : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
-        document.documentElement.dataset.theme = theme;
-      } catch (e) { /* storage blocked — keep default */ }
-      document.documentElement.classList.add('js');
+          : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      } catch (e) { /* storage blocked: keep light */ }
+      document.documentElement.dataset.theme = theme;
     })();
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
 
-  <!-- ═══════════════════════════ ICON SPRITE ═══════════════════════════ -->
   <svg class="sprite" aria-hidden="true" focusable="false">
     <symbol id="i-github" viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></symbol>
     <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
-    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></symbol>
-    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></symbol>
     <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
     <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-2.93 1.41-1.41M17.66 6.34l1.41-1.41M2 12h2M20 12h2M6.34 6.34 4.93 4.93M19.07 19.07l-1.41-1.41"/></symbol>
@@ -110,39 +106,28 @@
     <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
     <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
-    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
-    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></symbol>
     <symbol id="i-file" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></symbol>
   </svg>
 
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- Ambient background the glass surfaces blur -->
-  <div class="ambient" aria-hidden="true">
-    <div class="blob blob-1"></div>
-    <div class="blob blob-2"></div>
-    <div class="blob blob-3"></div>
-    <div class="ambient-grid"></div>
-  </div>
-
-
-  <!-- ═══════════════════════════ NAVBAR ═══════════════════════════ -->
   <header class="nav" id="nav">
-    <div class="nav-bar">
-      <a href="index.html" class="nav-logo" aria-label="Calvin Gacheru Mwangi — home">CALVIN GACHERU<span class="logo-dot" aria-hidden="true"></span></a>
-
+    <div class="nav-bar glass">
+      <a href="index.html" class="nav-logo">Calvin Gacheru Mwangi</a>
       <nav class="nav-menu" id="nav-menu" aria-label="Primary">
         <ul class="nav-links">
           <li><a href="index.html" class="nav-link">Home</a></li>
           <li><a href="projects.html" class="nav-link">Projects</a></li>
           <li><a href="about.html" class="nav-link">About</a></li>
-          <li><a href="contact.html" class="nav-link active" aria-current="page">Contact</a></li>
+          <li><a href="contact.html" class="nav-link" aria-current="page">Contact</a></li>
         </ul>
-        <span class="nav-indicator" aria-hidden="true"></span>
       </nav>
-
       <div class="nav-actions">
-        <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode">
+        <a class="btn btn-primary btn-sm nav-cv" href="Calvin_Gacheru_CV.pdf"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> CV</a>
+        <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode">
           <svg class="icon theme-icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
           <svg class="icon theme-icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
         </button>
@@ -156,44 +141,26 @@
 
   <main id="main">
 
-    <!-- ═══════════════════════════ CONTACT ═════════════════════════ -->
-    <section class="section section-first section-contact" id="contact" aria-labelledby="contact-title">
+    <section class="section" aria-labelledby="contact-title" style="padding-top:clamp(48px,7vw,88px)">
       <div class="container">
-        <div class="contact glass reveal">
-          <p class="eyebrow mono">01 — Contact</p>
-          <h1 class="contact-title" id="contact-title">Let’s build something <em class="serif">intelligent</em>.</h1>
-          <p class="section-sub">Open to internships, graduate roles, freelance work and collaborations on data or agentic AI.</p>
-
-          <div class="contact-cta">
-            <a class="btn btn-primary btn-lg magnetic" href="mailto:calvin.g.mwangi@gmail.com">
-              <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
-              calvin.g.mwangi@gmail.com
-            </a>
-            <button type="button" class="btn btn-glass btn-lg magnetic" id="copy-email" data-email="calvin.g.mwangi@gmail.com">
+        <div class="contact-panel glass">
+          <h1 id="contact-title">Contact</h1>
+          <p>I’m open to graduate and junior roles in data science and analytics, internships, and freelance analysis work. Email is the quickest way to reach me.</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:calvin.g.mwangi@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> calvin.g.mwangi@gmail.com</a>
+            <button type="button" class="btn btn-secondary" id="copy-email" data-email="calvin.g.mwangi@gmail.com">
               <svg class="icon icon-copy" aria-hidden="true"><use href="#i-copy"/></svg>
               <svg class="icon icon-check" aria-hidden="true"><use href="#i-check"/></svg>
               <span class="copy-label">Copy email</span>
             </button>
             <span class="sr-only" id="copy-status" aria-live="polite"></span>
           </div>
-
-          <ul class="socials">
-            <li><a class="social" href="https://github.com/Calvin-Gacheru" target="_blank" rel="noopener">
-              <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
-              <span><span class="social-label mono">GitHub</span>@Calvin-Gacheru</span>
-            </a></li>
-            <li><a class="social" href="https://ke.linkedin.com/in/calvin-gacheru-057672281" target="_blank" rel="noopener">
-              <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>
-              <span><span class="social-label mono">LinkedIn</span>calvin-gacheru</span>
-            </a></li>
-            <li><a class="social" href="https://instagram.com/cmgacheru" target="_blank" rel="noopener">
-              <svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg>
-              <span><span class="social-label mono">Instagram</span>@cmgacheru</span>
-            </a></li>
-            <li><a class="social" href="https://wa.me/cmgacheru" target="_blank" rel="noopener">
-              <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
-              <span><span class="social-label mono">WhatsApp</span>@cmgacheru</span>
-            </a></li>
+          <ul class="contact-links">
+            <li><a href="Calvin_Gacheru_CV.pdf"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> CV (PDF)</a></li>
+            <li><a href="Calvin_Gacheru_Resume.pdf"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Résumé (PDF)</a></li>
+            <li><a href="https://ke.linkedin.com/in/calvin-gacheru-057672281" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg> LinkedIn</a></li>
+            <li><a href="https://github.com/Calvin-Gacheru" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> GitHub</a></li>
+            <li><a href="https://instagram.com/cmgacheru" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg> Instagram</a></li>
           </ul>
         </div>
       </div>
@@ -201,19 +168,17 @@
 
   </main>
 
-  <!-- ═══════════════════════════ FOOTER ══════════════════════════ -->
   <footer class="footer">
     <div class="container footer-inner">
-      <div class="footer-center">
-        <p class="mono">© <span id="year">2026</span> Calvin Gacheru Mwangi · @cmgacheru</p>
-      </div>
+      <p>© <span data-year>2026</span> Calvin Gacheru Mwangi · Data Scientist &amp; Analyst · Nairobi, Kenya</p>
+      <ul class="footer-links">
+        <li><a href="mailto:calvin.g.mwangi@gmail.com">Email</a></li>
+        <li><a href="https://ke.linkedin.com/in/calvin-gacheru-057672281" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/Calvin-Gacheru" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="Calvin_Gacheru_CV.pdf">CV (PDF)</a></li>
+      </ul>
     </div>
   </footer>
-
-  <!-- Floating back-to-top, shown while scrolling up -->
-  <button type="button" class="to-top glass" id="to-top" aria-label="Back to top">
-    <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
-  </button>
 
   <script src="assets/js/script.js" defer></script>
 </body>
