@@ -304,7 +304,7 @@
         <header class="section-head reveal">
           <p class="eyebrow mono">02 — Selected work</p>
           <h2 class="section-title" id="work-title">Systems I’ve <em class="serif">shipped</em>.</h2>
-          <p class="section-sub">Eight featured projects, two tracks. Each one: the problem, the method, what it delivered and where it falls short.</p>
+          <p class="section-sub">Ten featured projects, two tracks. Each one: the problem, the method, what it delivered and where it falls short.</p>
         </header>
 
         <h3 class="track-title mono reveal"><span class="track-num">A</span> Data Science</h3>
@@ -333,6 +333,46 @@
           <article class="case glass reveal">
             <div class="case-top">
               <span class="case-id mono"><span class="case-kind">Model card</span> A-02</span>
+              <a class="case-link" href="https://github.com/Calvin-Gacheru/ab-testing-experimentation" target="_blank" rel="noopener" aria-label="A/B Testing Toolkit on GitHub (opens in new tab)">
+                <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+              </a>
+            </div>
+            <h4 class="case-title">A/B Testing — Ship It or Not?</h4>
+            <ol class="pipeline mono" aria-label="System flow">
+              <li>Sample size</li><li>SRM check</li><li>Inference</li><li>Holm</li><li>Decision</li>
+            </ol>
+            <dl class="pmr">
+              <div><dt class="mono">Problem</dt><dd>Teams ship changes on gut feel, or stop tests early because a dashboard checked every day looks good. Both lead to wrong launches.</dd></div>
+              <div><dt class="mono">Method</dt><dd>A tested Python toolkit (42 unit tests): power and sample size up front, sample-ratio and balance checks, z / Welch / bootstrap intervals, Holm correction, CUPED and O’Brien-Fleming sequential boundaries, ending in an explicit decision rule.</dd></div>
+              <div class="pmr-result"><dt class="mono">Result</dt><dd>Cookie Cats: don’t ship, 7-day retention falls 0.82 pp (Holm p = 0.006). Hillstrom email: ship the men’s email, +$0.77 per customer. Checking daily for 14 days pushes false positives to 21.9%; sequential boundaries hold them at 5.2%.</dd></div>
+              <div class="pmr-limits"><dt class="mono">Limits</dt><dd>Two public datasets, not live traffic. Cookie Cats has a borderline sample-ratio mismatch to explain before closing. CUPED barely helps here because the pre-period data predicts little.</dd></div>
+            </dl>
+            <ul class="tags mono"><li>Statistics</li><li>statsmodels</li><li>SciPy</li><li>CUPED</li><li>pytest</li></ul>
+          </article>
+
+          <article class="case glass reveal">
+            <div class="case-top">
+              <span class="case-id mono"><span class="case-kind">Model card</span> A-03</span>
+              <a class="case-link" href="https://github.com/Calvin-Gacheru/E-Commerce-Analytics" target="_blank" rel="noopener" aria-label="E-Commerce Analytics on GitHub (opens in new tab)">
+                <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+              </a>
+            </div>
+            <h4 class="case-title">E-Commerce Analytics with dbt</h4>
+            <ol class="pipeline mono" aria-label="System flow">
+              <li>9 CSVs</li><li>DuckDB</li><li>dbt staging</li><li>Star schema</li><li>KPI marts</li>
+            </ol>
+            <dl class="pmr">
+              <div><dt class="mono">Problem</dt><dd>An online marketplace’s data sits in nine disconnected CSVs. Leadership needs revenue, retention and delivery numbers they can trust.</dd></div>
+              <div><dt class="mono">Method</dt><dd>Raw data loaded into DuckDB, then layered dbt models: staging, intermediate, a Kimball star schema (4 facts, 4 dimensions) and reporting marts, guarded by 179 data tests and documented metric definitions. Runs unchanged on BigQuery.</dd></div>
+              <div class="pmr-result"><dt class="mono">Result</dt><dd>R$ 15.7M GMV on ~100k orders and 93% on-time delivery, but only 3% of customers buy again. Late orders drive bad reviews: 4.29 stars on time vs 1.70 when 8+ days late. Delivery time tracks review score (r = −0.33) far more than freight cost (r = −0.09).</dd></div>
+              <div class="pmr-limits"><dt class="mono">Limits</dt><dd>The dashboard is a written blueprint, not a published report. One marketplace, 2016–2018. Correlations, not causes.</dd></div>
+            </dl>
+            <ul class="tags mono"><li>SQL</li><li>dbt</li><li>DuckDB</li><li>Kimball</li><li>Jupyter</li></ul>
+          </article>
+
+          <article class="case glass reveal">
+            <div class="case-top">
+              <span class="case-id mono"><span class="case-kind">Model card</span> A-04</span>
               <a class="case-link" href="https://github.com/Calvin-Gacheru/financial-inclusion-east-africa" target="_blank" rel="noopener" aria-label="Financial Inclusion in East Africa on GitHub (opens in new tab)">
                 <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
               </a>
@@ -352,7 +392,7 @@
 
           <article class="case glass reveal">
             <div class="case-top">
-              <span class="case-id mono"><span class="case-kind">Model card</span> A-03</span>
+              <span class="case-id mono"><span class="case-kind">Model card</span> A-05</span>
               <a class="case-link" href="https://github.com/Calvin-Gacheru/africa-energy-forecast" target="_blank" rel="noopener" aria-label="Africa Energy Forecast on GitHub (opens in new tab)">
                 <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
               </a>
@@ -372,7 +412,7 @@
 
           <article class="case glass reveal">
             <div class="case-top">
-              <span class="case-id mono"><span class="case-kind">Model card</span> A-04</span>
+              <span class="case-id mono"><span class="case-kind">Model card</span> A-06</span>
               <a class="case-link" href="https://github.com/Calvin-Gacheru/Maternal-Risk-Detection-System" target="_blank" rel="noopener" aria-label="Maternal Risk Detection System on GitHub (opens in new tab)">
                 <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
               </a>
@@ -478,7 +518,7 @@
         </div>
         <div class="section-more reveal">
           <a class="btn btn-glass magnetic" href="projects.html">
-            View all 24 projects
+            View all 26 projects
             <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
           </a>
         </div>
