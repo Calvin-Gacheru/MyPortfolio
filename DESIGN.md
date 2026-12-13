@@ -23,7 +23,7 @@ Minimal, light-first portfolio with frosted glass on the surfaces that float ove
 Light is the default (daytime desk scene); dark follows the system preference or the toggle, stored in `localStorage` under `portfolio-theme`.
 
 ## Type
-One family: Geist (400–700) from Google Fonts. Name 40–64px / 650; page titles 36–52px; section titles 26–32px / 620; card titles 20px; body 16px; meta 13–15px. Tracking tightens with size (−0.035em at the top). Tabular numerals available via `.num`.
+Funnel Display (500–800) for headings, the name, the role line and the nav logo; Funnel Sans (400–700) for body and UI, both from Google Fonts. Name 44–72px / 750; page titles 36–52px; section titles 26–32px / 650; card titles 20px; body 16px; meta 13–15px. Tracking tightens with size (−0.03em at the top). Tabular numerals available via `.num`.
 
 ## Components
 - **Nav:** sticky pill of glass; active page tinted; CV button; theme toggle; collapses to a menu under 860px.
