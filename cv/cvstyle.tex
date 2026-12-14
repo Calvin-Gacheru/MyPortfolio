@@ -37,13 +37,12 @@
 ]
 
 % ── Palette ──────────────────────────────────────────────────────
-\definecolor{navy}{HTML}{13203A}
-\definecolor{ink}{HTML}{1C2230}
-\definecolor{muted}{HTML}{5E6778}
-\definecolor{accent}{HTML}{B07A1E}   % deep amber: readable on white, prints well
-\definecolor{amber}{HTML}{E0A93B}    % brighter amber for the dark header band
-\definecolor{headsub}{HTML}{B9C2D3}  % secondary text on the band
-\definecolor{rule}{HTML}{D5DAE1}
+% Cobalt blue and white, from the CMG monogram (same as the website).
+\definecolor{navy}{HTML}{0E2352}     % deep cobalt navy: headings
+\definecolor{ink}{HTML}{18213A}
+\definecolor{muted}{HTML}{5A6788}
+\definecolor{accent}{HTML}{1F4FD6}   % cobalt: ticks, bullets, links
+\definecolor{rule}{HTML}{D6DEF0}
 \color{ink}
 
 \setlength{\parindent}{0pt}
@@ -55,7 +54,7 @@
 \emergencystretch=3em
 \raggedright
 
-% ── Section headings: amber tick, uppercase label, hairline to the margin ──
+% ── Section headings: cobalt tick, uppercase label, hairline to the margin ──
 \newcommand{\sectionlabel}[1]{%
   {\color{accent}\rule[0.5pt]{9pt}{2.2pt}}\hspace{6pt}%
   \MakeUppercase{#1}\hspace{8pt}{\color{rule}\leaders\hrule height 0.55pt depth 0pt\hfill\kern0pt}}
@@ -91,27 +90,25 @@
   {\small\color{muted}#5\hspace{0.7em}\linkout{#3}{#2}}\par
 }
 
-% ── Header band ────────────────────────────────────────────────────
+% ── Header: white ground, navy name, cobalt role line and rule ─────
 % \cvheader{Role line}{Contact line}
 \newsavebox{\hdrbox}
 \newlength{\hdrpad}\setlength{\hdrpad}{7mm}
 \newcommand{\cvheader}[2]{%
   \sbox{\hdrbox}{\parbox[b]{\textwidth}{\raggedright
-    {\displayfont\fontsize{26}{30}\selectfont\color{white}Calvin Gacheru Mwangi}\par
+    {\displayfont\fontsize{26}{30}\selectfont\color{navy}Calvin Gacheru Mwangi}\par
     \vspace{3pt}
-    {\rolefont\fontsize{11.5}{14}\selectfont\color{amber}#1}\par
+    {\rolefont\fontsize{11.5}{14}\selectfont\color{accent}#1}\par
     \vspace{5pt}
-    {\fontsize{8.3}{10.5}\selectfont\color{headsub}#2}}}%
+    {\fontsize{8.3}{10.5}\selectfont\color{muted}#2}}}%
   \begin{tikzpicture}[remember picture,overlay]
-    \fill[navy] (current page.north west) rectangle
-      ([yshift=-\dimexpr\ht\hdrbox+\dp\hdrbox+2\hdrpad\relax]current page.north east);
-    \fill[amber] ([yshift=-\dimexpr\ht\hdrbox+\dp\hdrbox+2\hdrpad\relax]current page.north west) rectangle
-      ([yshift=-\dimexpr\ht\hdrbox+\dp\hdrbox+2\hdrpad+1.1mm\relax]current page.north east);
+    \fill[accent] ([xshift=\oddsidemargin+1in+\hoffset, yshift=-\dimexpr\ht\hdrbox+\dp\hdrbox+2\hdrpad\relax]current page.north west) rectangle
+      ([xshift=\oddsidemargin+1in+\hoffset+\textwidth, yshift=-\dimexpr\ht\hdrbox+\dp\hdrbox+2\hdrpad+0.7mm\relax]current page.north west);
     \node[anchor=north west, inner sep=0pt] at ([xshift=\oddsidemargin+1in+\hoffset, yshift=-\hdrpad]current page.north west) {\usebox{\hdrbox}};
   \end{tikzpicture}%
   \vspace*{\dimexpr\ht\hdrbox+\dp\hdrbox+2\hdrpad+1.1mm-\topmargin-1in-\voffset-\headheight-\headsep-1.5mm\relax}%
 }
-\newcommand{\hsep}{\hspace{0.55em}{\color{amber}·}\hspace{0.55em}}
+\newcommand{\hsep}{\hspace{0.55em}{\color{accent}·}\hspace{0.55em}}
 \newcommand{\contactline}{%
   Nairobi, Kenya\hsep
   \href{mailto:calvin.g.mwangi@gmail.com}{calvin.g.mwangi@gmail.com}\hsep

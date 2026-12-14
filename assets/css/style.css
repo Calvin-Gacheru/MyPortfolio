@@ -2,31 +2,31 @@
    Calvin Gacheru Mwangi — portfolio
    Minimal, light-first, with frosted glass on the surfaces that float
    over content (navigation, filter bar, featured panels, dialog).
-   Palette shared with the CV: navy ink, one amber accent.
+   Palette shared with the CV: cobalt blue on white, from the CMG monogram.
    ═══════════════════════════════════════════════════════════════ */
 
 /* ── Tokens ─────────────────────────────────────────────────────── */
 :root {
   color-scheme: light;
-  --bg:           #F3F5F8;
-  --ink:          #13203A;
-  --ink-2:        #47536B;
-  --ink-3:        #5E6A80;
-  --line:         rgba(19, 32, 58, 0.10);
-  --accent:       #8F5E12;   /* amber, dark enough for text on light */
-  --accent-soft:  rgba(224, 169, 59, 0.18);
-  --btn-bg:       #13203A;
+  --bg:           #FFFFFF;
+  --ink:          #0E2352;   /* deep cobalt navy, from the monogram ground */
+  --ink-2:        #3F4D6E;
+  --ink-3:        #5A6788;
+  --line:         rgba(14, 35, 82, 0.10);
+  --accent:       #1F4FD6;   /* cobalt, from the monogram */
+  --accent-soft:  rgba(31, 79, 214, 0.12);
+  --btn-bg:       #1F4FD6;
   --btn-ink:      #FFFFFF;
-  --btn-hover:    #1F3157;
+  --btn-hover:    #1A43B8;
 
-  --glass:        rgba(255, 255, 255, 0.60);
-  --glass-strong: rgba(255, 255, 255, 0.78);
-  --glass-edge:   rgba(255, 255, 255, 0.85);
-  --glass-line:   rgba(19, 32, 58, 0.08);
-  --shadow:       0 1px 2px rgba(19, 32, 58, 0.05), 0 12px 32px -12px rgba(19, 32, 58, 0.16);
+  --glass:        rgba(255, 255, 255, 0.62);
+  --glass-strong: rgba(255, 255, 255, 0.80);
+  --glass-edge:   rgba(255, 255, 255, 0.90);
+  --glass-line:   rgba(14, 35, 82, 0.08);
+  --shadow:       0 1px 2px rgba(14, 35, 82, 0.05), 0 12px 32px -12px rgba(14, 35, 82, 0.16);
 
-  --field-a:      rgba(64, 98, 170, 0.20);
-  --field-b:      rgba(224, 169, 59, 0.20);
+  --field-a:      rgba(31, 79, 214, 0.05);   /* a whisper of cobalt, never a colour block */
+  --field-b:      rgba(14, 35, 82, 0.03);
 
   --radius:       16px;
   --radius-sm:    10px;
@@ -39,25 +39,25 @@
 
 :root[data-theme='dark'] {
   color-scheme: dark;
-  --bg:           #0B1220;
-  --ink:          #E9EDF4;
-  --ink-2:        #B0BACB;
-  --ink-3:        #8E99AD;
+  --bg:           #0C111C;   /* near-neutral, so cobalt stays an accent */
+  --ink:          #F2F5FC;
+  --ink-2:        #BCC7E2;
+  --ink-3:        #93A0C2;
   --line:         rgba(255, 255, 255, 0.09);
-  --accent:       #E7B455;
-  --accent-soft:  rgba(224, 169, 59, 0.16);
-  --btn-bg:       #E7B455;
-  --btn-ink:      #13203A;
-  --btn-hover:    #F0C56F;
+  --accent:       #8EAEFF;   /* light cobalt, readable on the navy ground */
+  --accent-soft:  rgba(110, 150, 255, 0.18);
+  --btn-bg:       #2F5FE8;
+  --btn-ink:      #FFFFFF;
+  --btn-hover:    #4470F0;
 
-  --glass:        rgba(20, 30, 52, 0.55);
-  --glass-strong: rgba(20, 30, 52, 0.78);
+  --glass:        rgba(24, 30, 44, 0.60);
+  --glass-strong: rgba(24, 30, 44, 0.85);
   --glass-edge:   rgba(255, 255, 255, 0.07);
   --glass-line:   rgba(255, 255, 255, 0.06);
   --shadow:       0 1px 2px rgba(0, 0, 0, 0.30), 0 16px 40px -16px rgba(0, 0, 0, 0.55);
 
-  --field-a:      rgba(70, 110, 200, 0.26);
-  --field-b:      rgba(224, 169, 59, 0.12);
+  --field-a:      rgba(47, 95, 232, 0.08);
+  --field-b:      rgba(110, 150, 255, 0.03);
 }
 
 /* ── Base ───────────────────────────────────────────────────────── */
@@ -105,6 +105,9 @@ a:hover { color: var(--accent); }
 ::selection { background: var(--accent-soft); color: var(--ink); }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
 html { scrollbar-color: color-mix(in srgb, var(--ink) 25%, transparent) transparent; }
+
+/* Components set their own display (grid, flex), which would otherwise beat the hidden attribute */
+[hidden] { display: none !important; }
 
 .num { font-variant-numeric: tabular-nums; }
 .sr-only {
@@ -370,7 +373,7 @@ main { display: block; flex: 1 0 auto; }
   padding: 0; border-radius: 20px; color: var(--ink);
   background: var(--glass-strong);
 }
-.cert-dialog::backdrop { background: rgba(11, 18, 32, 0.45); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.cert-dialog::backdrop { background: rgba(12, 17, 28, 0.50); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
 .dialog-head, .dialog-foot { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 16px 14px 22px; }
 .dialog-head { border-bottom: 1px solid var(--line); }
 .dialog-foot { border-top: 1px solid var(--line); justify-content: flex-end; }

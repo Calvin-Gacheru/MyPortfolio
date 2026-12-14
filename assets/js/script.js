@@ -11,7 +11,7 @@
   const key = 'portfolio-theme';
   function apply(theme, persist) {
     root.dataset.theme = theme;
-    metaTheme?.setAttribute('content', theme === 'dark' ? '#0B1220' : '#F3F5F8');
+    metaTheme?.setAttribute('content', theme === 'dark' ? '#0C111C' : '#FFFFFF');
     if (toggle) {
       const label = theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
       toggle.setAttribute('aria-label', label);

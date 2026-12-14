@@ -4,7 +4,7 @@ Personal portfolio of a Data Scientist & Analyst: statistics, experimentation, a
 
 **Live:** https://calvin-gacheru.github.io/MyPortfolio/
 
-A minimal, light-first design with frosted glass on the surfaces that float over content, in the same navy and amber as the CV. Every featured project states its problem, method, result and limits. Design decisions are recorded in `PRODUCT.md` and `DESIGN.md`.
+A minimal, light-first design with frosted glass on the surfaces that float over content, in the same cobalt blue and white as the CV, résumé, cover letters and CMG monogram. Every featured project states its problem, method, result and limits. Design decisions are recorded in `PRODUCT.md` and `DESIGN.md`.
 
 ## Structure
 
@@ -22,7 +22,7 @@ A minimal, light-first design with frosted glass on the surfaces that float over
 ├── cv/                     CV and résumé sources (LaTeX + Markdown)
 ├── Calvin_Gacheru_CV.pdf       Built CV (stable public URL)
 ├── Calvin_Gacheru_Resume.pdf   Built résumé (stable public URL)
-├── favicon.svg, favicon-32.png, apple-touch-icon.png
+├── favicon.ico, favicon-32.png, apple-touch-icon.png
 └── sitemap.xml
 ```
 
